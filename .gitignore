@@ -1,0 +1,38 @@
+# Build outputs & ISOs
+*.iso
+
+# Staging / temporary build directories
+iso_post_sp2_5eraph/
+iso_build_post_sp2_fdv/
+FDVFILES_X64/
+
+# Python caches & backups
+__pycache__/
+*.py[cod]
+*.bak
+
+# macOS / Windows metadata
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# Drop-in payloads (keep folder READMEs)
+SOURCE/*
+!SOURCE/README.md
+
+5eraph-postsp2/*
+!5eraph-postsp2/README.md
+
+FDV/*
+!FDV/README.md
+!FDV/README.TXT
+
+GUIRUNONCE/*
+!GUIRUNONCE/README.md
+
+# Uncomment below if you prefer not to commit driver or NT5 resource binaries:
+# drivers/*
+# !drivers/README.md
+# NT5-resources/*
+# !NT5-resources/README.md

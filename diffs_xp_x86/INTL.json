@@ -1,0 +1,4073 @@
+{
+  "file": "INTL.INF",
+  "removed": {
+    "00000401": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000402": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000403": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000404": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00000405": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000406": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000407": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000408": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000409": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040d": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040e": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000040f": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000410": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000411": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00000412": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00000413": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000414": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000415": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000416": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000418": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000419": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041d": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041e": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000041f": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000420": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000421": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000422": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000423": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000424": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000425": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000426": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000427": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000429": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000042a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000042b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000042c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000042d": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000042f": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000432": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000434": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000435": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000436": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000437": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000438": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000439": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000043a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000043b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000043e": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000043f": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000440": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000441": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000443": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000444": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000445": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000446": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000447": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000449": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000044a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000044b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000044c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000044e": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000044f": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000450": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000452": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000456": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000457": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000045a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000465": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000046b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000046c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000481": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000801": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000804": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00000807": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000809": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000080a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000080c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000810": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000813": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000814": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000816": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000081a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000081d": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000082c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000083b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000083e": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000843": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000086b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c01": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c04": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00000c07": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c09": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c0a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c0c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c1a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c3b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00000c6b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001001": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001004": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00001007": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001009": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000100a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000100c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000101a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000103b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001401": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001404": [
+      "DelReg = FontSubs.Registry.Remove,FontLink.Registry.Remove"
+    ],
+    "00001407": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001409": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000140a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000140c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000141a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000143b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001801": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001809": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000180a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000180c": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000181a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000183b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001c01": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001c09": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001c0a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001c1a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00001c3b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002001": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002009": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000200a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000203b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002401": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002409": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000240a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000243b": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002801": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002809": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000280a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002c01": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002c09": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00002c0a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003001": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003009": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000300a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003401": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003409": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000340a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003801": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000380a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003c01": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00003c0a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00004001": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000400a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000440a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000480a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "00004c0a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "0000500a": [
+      "DelReg = FontSubs.Registry.Remove,FileSystem.Registry.FE"
+    ],
+    "agt.dll.lgfiles.arabic": [
+      "agt0401.dll"
+    ],
+    "agt.dll.lgfiles.centraleurope": [
+      "agt0405.dll",
+      "agt040e.dll",
+      "agt0415.dll"
+    ],
+    "agt.dll.lgfiles.chs": [
+      "agt0804.dll"
+    ],
+    "agt.dll.lgfiles.cht": [
+      "agt0404.dll"
+    ],
+    "agt.dll.lgfiles.cyrillic": [
+      "agt0419.dll"
+    ],
+    "agt.dll.lgfiles.greek": [
+      "agt0408.dll"
+    ],
+    "agt.dll.lgfiles.hebrew": [
+      "agt040d.dll"
+    ],
+    "agt.dll.lgfiles.japanese": [
+      "agt0411.dll"
+    ],
+    "agt.dll.lgfiles.korean": [
+      "agt0412.dll"
+    ],
+    "agt.dll.lgfiles.turkish": [
+      "agt041f.dll"
+    ],
+    "agt.dll.lgfiles.westerneurope": [
+      "agt0406.dll",
+      "agt0407.dll",
+      "agt040b.dll",
+      "agt040c.dll",
+      "agt0410.dll",
+      "agt0413.dll",
+      "agt0414.dll",
+      "agt0416.dll",
+      "agt041d.dll",
+      "agt0816.dll",
+      "agt0c0a.dll"
+    ],
+    "agt.hlp.lgfiles.arabic": [
+      "agt0401.hlp"
+    ],
+    "agt.hlp.lgfiles.centraleurope": [
+      "agt0405.hlp",
+      "agt040e.hlp",
+      "agt0415.hlp"
+    ],
+    "agt.hlp.lgfiles.chs": [
+      "agt0804.hlp"
+    ],
+    "agt.hlp.lgfiles.cht": [
+      "agt0404.hlp"
+    ],
+    "agt.hlp.lgfiles.cyrillic": [
+      "agt0419.hlp"
+    ],
+    "agt.hlp.lgfiles.greek": [
+      "agt0408.hlp"
+    ],
+    "agt.hlp.lgfiles.hebrew": [
+      "agt040d.hlp"
+    ],
+    "agt.hlp.lgfiles.japanese": [
+      "agt0411.hlp"
+    ],
+    "agt.hlp.lgfiles.korean": [
+      "agt0412.hlp"
+    ],
+    "agt.hlp.lgfiles.turkish": [
+      "agt041f.hlp"
+    ],
+    "agt.hlp.lgfiles.westerneurope": [
+      "agt0406.hlp",
+      "agt0407.hlp",
+      "agt040b.hlp",
+      "agt040c.hlp",
+      "agt0410.hlp",
+      "agt0413.hlp",
+      "agt0414.hlp",
+      "agt0416.hlp",
+      "agt041d.hlp",
+      "agt0816.hlp",
+      "agt0c0a.hlp"
+    ],
+    "arabic_fonts_remove": [
+      "85f1256.fon",
+      "85s1256.fon",
+      "andlso.ttf",
+      "artrbdo.ttf",
+      "artro.ttf",
+      "coue1256.fon",
+      "couf1256.fon",
+      "estre.ttf",
+      "sere1256.fon",
+      "serf1256.fon",
+      "simpbdo.ttf",
+      "simpfxo.ttf",
+      "simpo.ttf",
+      "smae1256.fon",
+      "smaf1256.fon",
+      "ssee1256.fon",
+      "ssef1256.fon",
+      "tradbdo.ttf",
+      "trado.ttf",
+      "vgaf1256.fon",
+      "vgas1256.fon"
+    ],
+    "baltic_fonts_remove": [
+      "85775.fon",
+      "85f1257.fon",
+      "85s1257.fon",
+      "app775.fon",
+      "coue1257.fon",
+      "couf1257.fon",
+      "sere1257.fon",
+      "serf1257.fon",
+      "smae1257.fon",
+      "smaf1257.fon",
+      "ssee1257.fon",
+      "ssef1257.fon",
+      "vga775.fon",
+      "vgaf1257.fon",
+      "vgas1257.fon"
+    ],
+    "centraleurope_fonts_remove": [
+      "8514fixe.fon",
+      "8514oeme.fon",
+      "8514syse.fon",
+      "app852.fon",
+      "cga40852.fon",
+      "cga80852.fon",
+      "couree.fon",
+      "courfe.fon",
+      "ega40852.fon",
+      "ega80852.fon",
+      "serifee.fon",
+      "seriffe.fon",
+      "smallee.fon",
+      "smallfe.fon",
+      "sserifee.fon",
+      "sseriffe.fon",
+      "vga852.fon",
+      "vgafixe.fon",
+      "vgasyse.fon"
+    ],
+    "chs_fonts_remove": [
+      "app936.fon",
+      "s8514fix.fon",
+      "s8514oem.fon",
+      "s8514sys.fon",
+      "simhei.ttf",
+      "simsun.ttc",
+      "svgafix.fon",
+      "svgasys.fon",
+      "vga936.fon"
+    ],
+    "cht_fonts_remove": [
+      "app950.fon",
+      "c8514fix.fon",
+      "c8514oem.fon",
+      "c8514sys.fon",
+      "cvgafix.fon",
+      "cvgasys.fon",
+      "mingliu.ttc",
+      "vga950.fon"
+    ],
+    "codepage_install_1250": [
+      "CopyFiles = NLS.CPFiles.1250"
+    ],
+    "codepage_install_20261": [
+      "AddReg = NLS.CPInstall.20261",
+      "CopyFiles = NLS.CPFiles.20261"
+    ],
+    "codepage_remove_10001": [
+      "AddReg = NLS.CPRemove.10001"
+    ],
+    "codepage_remove_10002": [
+      "AddReg = NLS.CPRemove.10002"
+    ],
+    "codepage_remove_10003": [
+      "AddReg = NLS.CPRemove.10003"
+    ],
+    "codepage_remove_10004": [
+      "AddReg = NLS.CPRemove.10004"
+    ],
+    "codepage_remove_10005": [
+      "AddReg = NLS.CPRemove.10005"
+    ],
+    "codepage_remove_10006": [
+      "AddReg = NLS.CPRemove.10006"
+    ],
+    "codepage_remove_10007": [
+      "AddReg = NLS.CPRemove.10007"
+    ],
+    "codepage_remove_10008": [
+      "AddReg = NLS.CPRemove.10008"
+    ],
+    "codepage_remove_10010": [
+      "AddReg = NLS.CPRemove.10010"
+    ],
+    "codepage_remove_10017": [
+      "AddReg = NLS.CPRemove.10017"
+    ],
+    "codepage_remove_10021": [
+      "AddReg = NLS.CPRemove.10021"
+    ],
+    "codepage_remove_10029": [
+      "AddReg = NLS.CPRemove.10029"
+    ],
+    "codepage_remove_10079": [
+      "AddReg = NLS.CPRemove.10079"
+    ],
+    "codepage_remove_10081": [
+      "AddReg = NLS.CPRemove.10081"
+    ],
+    "codepage_remove_10082": [
+      "AddReg = NLS.CPRemove.10082"
+    ],
+    "codepage_remove_1026": [
+      "AddReg = NLS.CPRemove.1026"
+    ],
+    "codepage_remove_1047": [
+      "AddReg = NLS.CPRemove.1047"
+    ],
+    "codepage_remove_1140": [
+      "AddReg = NLS.CPRemove.1140"
+    ],
+    "codepage_remove_1141": [
+      "AddReg = NLS.CPRemove.1141"
+    ],
+    "codepage_remove_1142": [
+      "AddReg = NLS.CPRemove.1142"
+    ],
+    "codepage_remove_1143": [
+      "AddReg = NLS.CPRemove.1143"
+    ],
+    "codepage_remove_1144": [
+      "AddReg = NLS.CPRemove.1144"
+    ],
+    "codepage_remove_1145": [
+      "AddReg = NLS.CPRemove.1145"
+    ],
+    "codepage_remove_1146": [
+      "AddReg = NLS.CPRemove.1146"
+    ],
+    "codepage_remove_1147": [
+      "AddReg = NLS.CPRemove.1147"
+    ],
+    "codepage_remove_1148": [
+      "AddReg = NLS.CPRemove.1148"
+    ],
+    "codepage_remove_1149": [
+      "AddReg = NLS.CPRemove.1149"
+    ],
+    "codepage_remove_20000": [
+      "AddReg = NLS.CPRemove.20000"
+    ],
+    "codepage_remove_20001": [
+      "AddReg = NLS.CPRemove.20001"
+    ],
+    "codepage_remove_20002": [
+      "AddReg = NLS.CPRemove.20002"
+    ],
+    "codepage_remove_20003": [
+      "AddReg = NLS.CPRemove.20003"
+    ],
+    "codepage_remove_20004": [
+      "AddReg = NLS.CPRemove.20004"
+    ],
+    "codepage_remove_20005": [
+      "AddReg = NLS.CPRemove.20005"
+    ],
+    "codepage_remove_20105": [
+      "AddReg = NLS.CPRemove.20105"
+    ],
+    "codepage_remove_20106": [
+      "AddReg = NLS.CPRemove.20106"
+    ],
+    "codepage_remove_20107": [
+      "AddReg = NLS.CPRemove.20107"
+    ],
+    "codepage_remove_20108": [
+      "AddReg = NLS.CPRemove.20108"
+    ],
+    "codepage_remove_20127": [
+      "AddReg = NLS.CPRemove.20127"
+    ],
+    "codepage_remove_20269": [
+      "AddReg = NLS.CPRemove.20269"
+    ],
+    "codepage_remove_20273": [
+      "AddReg = NLS.CPRemove.20273"
+    ],
+    "codepage_remove_20277": [
+      "AddReg = NLS.CPRemove.20277"
+    ],
+    "codepage_remove_20278": [
+      "AddReg = NLS.CPRemove.20278"
+    ],
+    "codepage_remove_20280": [
+      "AddReg = NLS.CPRemove.20280"
+    ],
+    "codepage_remove_20284": [
+      "AddReg = NLS.CPRemove.20284"
+    ],
+    "codepage_remove_20285": [
+      "AddReg = NLS.CPRemove.20285"
+    ],
+    "codepage_remove_20290": [
+      "AddReg = NLS.CPRemove.20290"
+    ],
+    "codepage_remove_20297": [
+      "AddReg = NLS.CPRemove.20297"
+    ],
+    "codepage_remove_20420": [
+      "AddReg = NLS.CPRemove.20420"
+    ],
+    "codepage_remove_20423": [
+      "AddReg = NLS.CPRemove.20423"
+    ],
+    "codepage_remove_20424": [
+      "AddReg = NLS.CPRemove.20424"
+    ],
+    "codepage_remove_20833": [
+      "AddReg = NLS.CPRemove.20833"
+    ],
+    "codepage_remove_20838": [
+      "AddReg = NLS.CPRemove.20838"
+    ],
+    "codepage_remove_20866": [
+      "AddReg = NLS.CPRemove.20866"
+    ],
+    "codepage_remove_20871": [
+      "AddReg = NLS.CPRemove.20871"
+    ],
+    "codepage_remove_20880": [
+      "AddReg = NLS.CPRemove.20880"
+    ],
+    "codepage_remove_20905": [
+      "AddReg = NLS.CPRemove.20905"
+    ],
+    "codepage_remove_20924": [
+      "AddReg = NLS.CPRemove.20924"
+    ],
+    "codepage_remove_20932": [
+      "AddReg = NLS.CPRemove.20932"
+    ],
+    "codepage_remove_20936": [
+      "AddReg = NLS.CPRemove.20936"
+    ],
+    "codepage_remove_20949": [
+      "AddReg = NLS.CPRemove.20949"
+    ],
+    "codepage_remove_21025": [
+      "AddReg = NLS.CPRemove.21025"
+    ],
+    "codepage_remove_21027": [
+      "AddReg = NLS.CPRemove.21027"
+    ],
+    "codepage_remove_21866": [
+      "AddReg = NLS.CPRemove.21866"
+    ],
+    "codepage_remove_28592": [
+      "AddReg = NLS.CPRemove.28592"
+    ],
+    "codepage_remove_28593": [
+      "AddReg = NLS.CPRemove.28593"
+    ],
+    "codepage_remove_28594": [
+      "AddReg = NLS.CPRemove.28594"
+    ],
+    "codepage_remove_28595": [
+      "AddReg = NLS.CPRemove.28595"
+    ],
+    "codepage_remove_28596": [
+      "AddReg = NLS.CPRemove.28596"
+    ],
+    "codepage_remove_28597": [
+      "AddReg = NLS.CPRemove.28597"
+    ],
+    "codepage_remove_28598": [
+      "AddReg = NLS.CPRemove.28598"
+    ],
+    "codepage_remove_28599": [
+      "AddReg = NLS.CPRemove.28599"
+    ],
+    "codepage_remove_28605": [
+      "AddReg = NLS.CPRemove.28605"
+    ],
+    "codepage_remove_37": [
+      "AddReg = NLS.CPRemove.37"
+    ],
+    "codepage_remove_38598": [
+      "AddReg = NLS.CPRemove.38598"
+    ],
+    "codepage_remove_500": [
+      "AddReg = NLS.CPRemove.500"
+    ],
+    "codepage_remove_54936": [
+      "AddReg = NLS.CPRemove.54936",
+      "DelFiles = NLS.CPFiles.54936"
+    ],
+    "codepage_remove_708": [
+      "AddReg = NLS.CPRemove.708"
+    ],
+    "codepage_remove_858": [
+      "AddReg = NLS.CPRemove.858"
+    ],
+    "codepage_remove_860": [
+      "AddReg = NLS.CPRemove.860"
+    ],
+    "codepage_remove_861": [
+      "AddReg = NLS.CPRemove.861"
+    ],
+    "codepage_remove_863": [
+      "AddReg = NLS.CPRemove.863"
+    ],
+    "codepage_remove_864": [
+      "AddReg = NLS.CPRemove.864"
+    ],
+    "codepage_remove_865": [
+      "AddReg = NLS.CPRemove.865"
+    ],
+    "codepage_remove_869": [
+      "AddReg = NLS.CPRemove.869"
+    ],
+    "codepage_remove_870": [
+      "AddReg = NLS.CPRemove.870"
+    ],
+    "codepage_remove_875": [
+      "AddReg = NLS.CPRemove.875"
+    ],
+    "console.lgreg.remove.chs": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\Nls\",\"00000804\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\TrueTypeFont\",\"936\""
+    ],
+    "console.lgreg.remove.cht": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\Nls\",\"00000404\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\TrueTypeFont\",\"950\""
+    ],
+    "console.lgreg.remove.japanese": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\Nls\",\"00000411\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\TrueTypeFont\",\"932\""
+    ],
+    "console.lgreg.remove.korean": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\Nls\",\"00000412\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Console\\TrueTypeFont\",\"949\""
+    ],
+    "cyrillic_fonts_remove": [
+      "8514fixr.fon",
+      "8514oemr.fon",
+      "8514sysr.fon",
+      "85855.fon",
+      "app855.fon",
+      "app866.fon",
+      "cga40866.fon",
+      "cga80866.fon",
+      "courer.fon",
+      "courfr.fon",
+      "ega40866.fon",
+      "ega80866.fon",
+      "serifer.fon",
+      "seriffr.fon",
+      "smaller.fon",
+      "smallfr.fon",
+      "sserifer.fon",
+      "sseriffr.fon",
+      "vga855.fon",
+      "vga866.fon",
+      "vgafixr.fon",
+      "vgasysr.fon"
+    ],
+    "destinationdirs": [
+      "AGT.DLL.LGFiles.Arabic = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.CentralEurope = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.CHS = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.CHT = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Cyrillic = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Greek = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Hebrew = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Japanese = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Korean = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Thai = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.Turkish = 10,msagent\\intl",
+      "AGT.DLL.LGFiles.WesternEurope = 10,msagent\\intl",
+      "AGT.HLP.LGFiles.Arabic = 10,help",
+      "AGT.HLP.LGFiles.CentralEurope = 10,help",
+      "AGT.HLP.LGFiles.CHS = 10,help",
+      "AGT.HLP.LGFiles.CHT = 10,help",
+      "AGT.HLP.LGFiles.Cyrillic = 10,help",
+      "AGT.HLP.LGFiles.Greek = 10,help",
+      "AGT.HLP.LGFiles.Hebrew = 10,help",
+      "AGT.HLP.LGFiles.Japanese = 10,help",
+      "AGT.HLP.LGFiles.Korean = 10,help",
+      "AGT.HLP.LGFiles.Thai = 10,help",
+      "AGT.HLP.LGFiles.Turkish = 10,help",
+      "AGT.HLP.LGFiles.WesternEurope = 10,help",
+      "Arabic_Fonts_Remove = 20",
+      "Baltic_Fonts =20",
+      "Baltic_Fonts_Remove =20",
+      "CentralEurope_Fonts =20",
+      "CentralEurope_Fonts_Remove =20",
+      "CHS_Fonts_Remove = 20",
+      "CHT_Fonts_Remove = 20",
+      "Cyrillic_Fonts =20",
+      "Cyrillic_Fonts_Remove =20",
+      "Georgian_Fonts_Remove =20",
+      "Greek_Fonts_Remove =20",
+      "Hebrew_Fonts_Remove = 20",
+      "Indian_Fonts_Remove = 20",
+      "JPN_Fonts_Remove = 20",
+      "KOR_Fonts_Remove = 20",
+      "Thai_Fonts_Remove = 20",
+      "Turkish_Fonts_Remove =20",
+      "Vietnamese_Fonts_Remove =20",
+      "WesternEurope_Fonts =20",
+      "WesternEurope_Fonts_Remove =20"
+    ],
+    "fontlink.registry.remove": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"Microsoft Sans Serif\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",Tahoma"
+    ],
+    "fonts.lgreg.remove.arabic": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Andalus (TrueType)\",,andlso.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Arabic Transparent (TrueType)\",,artro.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Arabic Transparent Bold (TrueType)\",,artrbdo.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Estrangelo Edessa (TrueType)\",,estre.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Simplified Arabic (TrueType)\",,simpo.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Simplified Arabic Bold (TrueType)\",,simpbdo.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Simplified Arabic Fixed (TrueType)\",,simpfxo.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Traditional Arabic (TrueType)\",,trado.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Traditional Arabic Bold (TrueType)\",,tradbdo.ttf"
+    ],
+    "fonts.lgreg.remove.chs": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"SimSun\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"SimHei (TrueType)\",,simhei.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"SimSun & NSimSun (TrueType)\",,simsun.ttc"
+    ],
+    "fonts.lgreg.remove.cht": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"PMingLiU\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"MingLiU & PMingLiU (TrueType)\",,mingliu.ttc",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"\u7d30\u660e\u9ad4 & \u65b0\u7d30\u660e\u9ad4 (TrueType)\",,mingliu.ttc"
+    ],
+    "fonts.lgreg.remove.hebrew": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Aharoni Bold (TrueType)\",,ahronbd.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"David Bold (TrueType)\",,davidbd.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"David Regular (TrueType)\",,david.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"David Transparent (TrueType)\",,davidtr.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Fixed Miriam Transparent (TrueType)\",,mriamfx.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"FrankRuehl (TrueType)\",,frank.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Levenim MT (TrueType)\",,lvnm.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Levenim MT Bold (TrueType)\",,lvnmbd.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Miriam (TrueType)\",,mriam.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Miriam Fixed (TrueType)\",,mriamc.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Miriam Transparent (TrueType)\",,mriamtr.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Narkisim (TrueType)\",,nrkis.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Rod (TrueType)\",,rod.ttf",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Rod Transparent (TrueType)\",,rodtr.ttf"
+    ],
+    "fonts.lgreg.remove.japanese": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"Lucida Sans Unicode\",0x00010000,\"MSGOTHIC.TTC,MS UI Gothic\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"MS PGothic\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"MS Gothic & MS PGothic & MS UI Gothic (TrueType)\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"MS Mincho & MS PMincho (TrueType)\",,MSMINCHO.TTC",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"\uff2d\uff33 \u30b4\u30b7\u30c3\u30af & \uff2d\uff33 \uff30\u30b4\u30b7\u30c3\u30af & MS UI Gothic (TrueType)\",,MSGOTHIC.TTC",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"\uff2d\uff33 \u660e\u671d & \uff2d\uff33 \uff30\u660e\u671d (TrueType)\",,MSMINCHO.TTC"
+    ],
+    "fonts.lgreg.remove.korean": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"Gulim\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Batang & BatangChe & Gungsuh & GungsuhChe (TrueType)\",,batang.ttc",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Gulim & GulimChe & Dotum & DotumChe (TrueType)\",,gulim.ttc",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"\uad74\ub9bc & \uad74\ub9bc\uccb4 & \ub3cb\uc6c0 & \ub3cb\uc6c0\uccb4 (TrueType)\",,gulim.ttc",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"\ubc14\ud0d5 & \ubc14\ud0d5\uccb4 & \uad81\uc11c & \uad81\uc11c\uccb4 (TrueType)\",,batang.ttc"
+    ],
+    "fonts.lgreg.remove.thai": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Angsana New (TrueType)\",,ANGSA.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Angsana New Bold (TrueType)\",,ANGSAB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Angsana New Bold Italic (TrueType)\",,ANGSAZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Angsana New Italic (TrueType)\",,ANGSAI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"AngsanaUPC (TrueType)\",,ANGSAU.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"AngsanaUPC Bold (TrueType)\",,ANGSAUB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"AngsanaUPC Bold Italic (TrueType)\",,ANGSAUZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"AngsanaUPC Italic (TrueType)\",,ANGSAUI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Browallia New (TrueType)\",,BROWA.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Browallia New Bold (TrueType)\",,BROWAB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Browallia New Bold Italic (TrueType)\",,BROWAZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Browallia New Italic (TrueType)\",,BROWAI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"BrowalliaUPC (TrueType)\",,BROWAU.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"BrowalliaUPC Bold (TrueType)\",,BROWAUB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"BrowalliaUPC Bold Italic (TrueType)\",,BROWAUZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"BrowalliaUPC Italic (TrueType)\",,BROWAUI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Cordia New (TrueType)\",,CORDIA.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Cordia New Bold (TrueType)\",,CORDIAB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Cordia New Bold Italic (TrueType)\",,CORDIAZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"Cordia New Italic (TrueType)\",,CORDIAI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"CordiaUPC (TrueType)\",,CORDIAU.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"CordiaUPC Bold (TrueType)\",,CORDIAUB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"CordiaUPC Bold Italic (TrueType)\",,CORDIAUZ.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"CordiaUPC Italic (TrueType)\",,CORDIAUI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"DilleniaUPC (TrueType)\",,UPCDL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"DilleniaUPC Bold (TrueType)\",,UPCDB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"DilleniaUPC Bold Italic (TrueType)\",,UPCDBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"DilleniaUPC Italic (TrueType)\",,UPCDI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"EucrosiaUPC (TrueType)\",,UPCEL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"EucrosiaUPC Bold (TrueType)\",,UPCEB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"EucrosiaUPC Bold Italic (TrueType)\",,UPCEBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"EucrosiaUPC Italic (TrueType)\",,UPCEI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"FreesiaUPC (TrueType)\",,UPCFL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"FreesiaUPC Bold (TrueType)\",,UPCFB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"FreesiaUPC Bold Italic (TrueType)\",,UPCFBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"FreesiaUPC Italic (TrueType)\",,UPCFI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"IrisUPC (TrueType)\",,UPCIL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"IrisUPC Bold (TrueType)\",,UPCIB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"IrisUPC Bold Italic (TrueType)\",,UPCIBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"IrisUPC Italic (TrueType)\",,UPCII.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"JasmineUPC (TrueType)\",,UPCJL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"JasmineUPC Bold (TrueType)\",,UPCJB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"JasmineUPC Bold Italic (TrueType)\",,UPCJBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"JasmineUPC Italic (TrueType)\",,UPCJI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"KodchiangUPC (TrueType)\",,UPCKL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"KodchiangUPC Bold (TrueType)\",,UPCKB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"KodchiangUPC Bold Italic (TrueType)\",,UPCKBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"KodchiangUPC Italic (TrueType)\",,UPCKI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"LilyUPC (TrueType)\",,UPCLL.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"LilyUPC Bold (TrueType)\",,UPCLB.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"LilyUPC Bold Italic (TrueType)\",,UPCLBI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"LilyUPC Italic (TrueType)\",,UPCLI.TTF",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\",\"MS Dialog Light 8,10 (VGA res)\",,MSDLG874.FON"
+    ],
+    "fontsubs.registry.remove": [
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontMapper\",\"DEFAULT\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"@\u6a19\u6e96\u30b4\u30b7\u30c3\u30af\",,\"@\uff2d\uff33 \u30b4\u30b7\u30c3\u30af\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"@\u6a19\u6e96\u660e\u671d\",,\"@\uff2d\uff33 \u660e\u671d\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"AngsanaUPC,0\",,\"AngsanaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial (Arabic),178\",,\"Arial,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial (Hebrew),177\",,\"Arial,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial CE,0\",,\"Arial,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial Cyr,0\",,\"Arial,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial Greek,0\",,\"Arial,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial Tur,0\",,\"Arial,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Arial,222\",,\"Arial,0\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"BrowalliaUPC,0\",,\"BrowalliaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"CordiaUPC,0\",,\"CordiaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New (Arabic),178\",,\"Courier New,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New (Hebrew),177\",,\"Courier New,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New CE,0\",,\"Courier New,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New Cyr,0\",,\"Courier New,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New Greek,0\",,\"Courier New,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New Tur,0\",,\"Courier New,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier New,222\",,\"Courier New,0\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,0\",,\"Courier New,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,0\",,\"Courier New,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,0\",,\"Courier New,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,0\",,\"Courier New,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,0\",,\"Courier New,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Courier,222\",,\"Courier,0\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"DilleniaUPC,0\",,\"DilleniaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"EucrosiaUPC,0\",,\"EucrosiaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys Greek,0\",,\"Fixedsys,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys,0\",,\"Fixedsys,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys,0\",,\"Fixedsys,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys,0\",,\"Fixedsys,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys,0\",,\"Fixedsys,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Fixedsys,0\",,\"Fixedsys,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"FreesiaUPC,0\",,\"FreesiaUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,0\",,\"MS Sans Serif,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Helv,222\",,\"MS Sans Serif,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"IrisUPC,0\",,\"IrisUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"JasmineUPC,0\",,\"JasmineUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"KodchiangUPC,0\",,\"KodchiangUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"LilyUPC,0\",,\"LilyUPC,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Dialog Light,0\",,\"MS Dialog Light,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Dialog,0\",,\"MS Dialog,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif Greek,0\",,\"MS Sans Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Sans Serif,0\",,\"MS Sans Serif,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif Greek,0\",,\"MS Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,0\",,\"MS Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,0\",,\"MS Serif,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,0\",,\"MS Serif,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,0\",,\"MS Serif,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,0\",,\"MS Serif,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Serif,222\",,\"Microsoft Sans Serif,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"MS Shell Dlg,0\",,\"MS Sans Serif,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts Greek,0\",,\"Small Fonts,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,222\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Small Fonts,0\",,\"Small Fonts,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System Greek,0\",,\"System,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System,0\",,\"System,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System,0\",,\"System,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System,0\",,\"System,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System,0\",,\"System,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"System,0\",,\"System,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tahoma,222\",,\"Tahoma,0\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman (Arabic),178\",,\"Times New Roman,178\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman (Hebrew),177\",,\"Times New Roman,177\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman CE,0\",,\"Times New Roman,238\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman Cyr,0\",,\"Times New Roman,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman Greek,0\",,\"Times New Roman,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman Tur,0\",,\"Times New Roman,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Times New Roman,222\",,\"Times New Roman,0\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tms Rmn,0\",,\"MS Serif,161\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tms Rmn,0\",,\"MS Serif,162\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tms Rmn,0\",,\"MS Serif,186\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tms Rmn,0\",,\"MS Serif,204\"",
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"Tms Rmn,0\",,\"MS Serif,238\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\u30b4\u30b7\u30c3\u30af\",,\"\uff2d\uff33 \u30b4\u30b7\u30c3\u30af\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\u6a19\u6e96\u30b4\u30b7\u30c3\u30af\",,\"\uff2d\uff33 \u30b4\u30b7\u30c3\u30af\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\u6a19\u6e96\u660e\u671d\",,\"\uff2d\uff33 \u660e\u671d\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\uff78\uff70\uff98\uff74\",,\"Courier\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\uff7a\uff9e\uff7c\uff6f\uff78\",,\"\uff2d\uff33 \u30b4\u30b7\u30c3\u30af\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\uff80\uff72\uff91\uff7d\uff9e\uff9b\uff8f\uff9d\",,\"Times New Roman\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontSubstitutes\",\"\uff8d\uff99\uff8d\uff9e\uff81\uff76\",,\"Arial\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\FontAssoc\\Associated Charset\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\FontAssoc\\Associated DefaultFonts\""
+    ],
+    "georgian_fonts_remove": [
+      "sylfaen.ttf"
+    ],
+    "greek_fonts_remove": [
+      "8514fixg.fon",
+      "8514oemg.fon",
+      "8514sysg.fon",
+      "cga40737.fon",
+      "cga40869.fon",
+      "cga80737.fon",
+      "cga80869.fon",
+      "coureg.fon",
+      "courfg.fon",
+      "dos737.fon",
+      "ega40737.fon",
+      "ega40869.fon",
+      "ega80737.fon",
+      "ega80869.fon",
+      "serifeg.fon",
+      "seriffg.fon",
+      "smalleg.fon",
+      "smallfg.fon",
+      "sserifeg.fon",
+      "sseriffg.fon",
+      "vga737.fon",
+      "vga869.fon",
+      "vgafixg.fon",
+      "vgasysg.fon"
+    ],
+    "hebrew_fonts_remove": [
+      "85f1255.fon",
+      "85s1255.fon",
+      "ahronbd.ttf",
+      "coue1255.fon",
+      "couf1255.fon",
+      "david.ttf",
+      "davidbd.ttf",
+      "davidtr.ttf",
+      "frank.ttf",
+      "lvnm.ttf",
+      "lvnmbd.ttf",
+      "mriam.ttf",
+      "mriamc.ttf",
+      "mriamfx.ttf",
+      "mriamtr.ttf",
+      "nrkis.ttf",
+      "rod.ttf",
+      "rodtr.ttf",
+      "sere1255.fon",
+      "serf1255.fon",
+      "smae1255.fon",
+      "smaf1255.fon",
+      "ssee1255.fon",
+      "ssef1255.fon",
+      "vgaf1255.fon",
+      "vgas1255.fon"
+    ],
+    "ime.lgfiles.remove.chs": [
+      "WINGB.IME",
+      "WINPY.IME",
+      "WINPY.MB",
+      "WINSP.IME",
+      "WINSP.MB",
+      "WINZM.IME",
+      "WINZM.MB"
+    ],
+    "ime.lgfiles.remove.cht": [
+      "a15.tbl",
+      "a234.tbl",
+      "acode.tbl",
+      "arphr.tbl",
+      "arptr.tbl",
+      "array30.tab",
+      "arrayhw.tab",
+      "chajei.ime",
+      "dayi.ime",
+      "dayiphr.tbl",
+      "dayiptr.tbl",
+      "lcphrase.tbl",
+      "lcptr.tbl",
+      "miniime.tpl",
+      "msdayi.tbl",
+      "phon.ime",
+      "phon.tbl",
+      "phoncode.tbl",
+      "phonptr.tbl",
+      "quick.ime",
+      "romanime.ime",
+      "unicdime.ime",
+      "uniime.dll",
+      "winar30.ime",
+      "winime.ime"
+    ],
+    "ime.lgreg.remove.chs": [
+      "HKCR,\"CLSID\\{873046D8-0AD2-486C-ADEF-3C7701D95EB2}\"",
+      "HKCR,\"CLSID\\{F3BA9074-6C7E-11D4-97FA-0080C882687E}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\CTF\\TIP\\{F3BA9074-6C7E-11D4-97FA-0080C882687E}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\TIP Shared\\1.1\\IMEPad\\2052\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\00000804\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0010804\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0020804\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0030804\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0050804\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E00E0804\""
+    ],
+    "ime.lgreg.remove.cht": [
+      "HKCR,\"CLSID\\{531FDEBF-9B4C-4A43-A2AA-960E8FCDC732}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\CTF\\TIP\\{531FDEBF-9B4C-4A43-A2AA-960E8FCDC732}\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\00000404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0010404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0020404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0030404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0040404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0050404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0060404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0070404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0080404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0090404\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E01F0404\""
+    ],
+    "ime.lgreg.remove.japanese": [
+      "HKCR,\"CLSID\\{B3209488-CB34-4017-8E13-10CFCA2519FE}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\CTF\\TIP\\{B3209488-CB34-4017-8E13-10CFCA2519FE}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\IMEMIP\\0x0411\"",
+      "HKLM,\"Software\\Microsoft\\Windows\\CurrentVersion\\IMEJP\\8.1\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\00000411\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0010411\""
+    ],
+    "ime.lgreg.remove.korean": [
+      "HKCR,\"CLSID\\{766A2C15-B226-4fd6-B52A-867B3EBF38D2}\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\CTF\\TIP\\{766A2C15-B226-4fd6-B52A-867B3EBF38D2}\"",
+      "HKLM,\"SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\E0010412\"",
+      "HKLM,SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts\\00000412"
+    ],
+    "indexsrv_language_chinese_simplified_files": [
+      "chsbrkr.dll",
+      "noise.chs,,,16"
+    ],
+    "indexsrv_language_chinese_simplified_reg": [
+      "HKCR,\"CLSID\\{9717fc70-c1bc-11d0-9692-00a0c908146e}\",\"\",0x00000000,\"Chinese_Simplified Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{9717fc70-c1bc-11d0-9692-00a0c908146e}\\InprocServer32\",\"\",0x00000000,\"chsbrkr.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Simplified\",\"Locale\",0x00010001,2052",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Simplified\",\"NoiseFile\",0x00000002,\"noise.chs\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"StemmerClass\",0x00000000,\"{78fe669a-186e-4108-96e9-77b586c1332f}\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Simplified\",\"WBreakerClass\",0x00000000,\"{9717fc70-c1bc-11d0-9692-00a0c908146e}\""
+    ],
+    "indexsrv_language_chinese_traditional_files": [
+      "chtbrkr.dll",
+      "noise.cht,,,16"
+    ],
+    "indexsrv_language_chinese_traditional_reg": [
+      "HKCR,\"CLSID\\{954F1760-C1BC-11D0-9692-00A0C908146E}\",\"\",0x00000000,\"Chinese_Traditional Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{954F1760-C1BC-11D0-9692-00A0C908146E}\\InprocServer32\",\"\",0x00000000,\"chtbrkr.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Traditional\",\"Locale\",0x00010001,1028",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Traditional\",\"NoiseFile\",0x00000002,\"noise.cht\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"StemmerClass\",0x00000000,\"{78fe669a-186e-4108-96e9-77b586c1332f}\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Chinese_Traditional\",\"WBreakerClass\",0x00000000,\"{954F1760-C1BC-11D0-9692-00A0C908146E}\""
+    ],
+    "indexsrv_language_dutch_dutch_files": [
+      "noise.nld,,,16",
+      "wbcache.nld",
+      "wbdbase.nld"
+    ],
+    "indexsrv_language_dutch_dutch_reg": [
+      "HKCR,\"CLSID\\{66b37110-8bf2-11ce-be59-00aa0051fe20}\",\"\",0x00000000,\"Dutch_Dutch Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{66b37110-8bf2-11ce-be59-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{860d28d0-8bf4-11ce-be59-00aa0051fe20}\",\"\",0x00000000,\"Dutch_Dutch Stemmer Resources\"",
+      "HKCR,\"CLSID\\{860d28d0-8bf4-11ce-be59-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Dutch_Dutch\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Dutch_Dutch\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Dutch_Dutch\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Dutch_Dutch\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Dutch_Dutch\",\"Locale\",0x00010001,1043",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Dutch_Dutch\",\"NoiseFile\",0x00000002,\"noise.nld\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Dutch_Dutch\",\"StemmerClass\",0x00000000,\"{860d28d0-8bf4-11ce-be59-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Dutch_Dutch\",\"WBreakerClass\",0x00000000,\"{66b37110-8bf2-11ce-be59-00aa0051fe20}\""
+    ],
+    "indexsrv_language_english_uk_files": [
+      "noise.eng,,,16"
+    ],
+    "indexsrv_language_english_uk_reg": [
+      "HKCR,\"CLSID\\{d99f7670-7f1a-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"English_UK Stemmer Resources\"",
+      "HKCR,\"CLSID\\{d99f7670-7f1a-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_UK\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_UK\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_UK\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_UK\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_UK\",\"Locale\",0x00010001,2057",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_UK\",\"NoiseFile\",0x00000002,\"noise.eng\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_UK\",\"StemmerClass\",0x00000000,\"{d99f7670-7f1a-11ce-be57-00aa0051fe20}\""
+    ],
+    "indexsrv_language_english_us_files": [
+      "infosoft.dll",
+      "noise.enu,,,16",
+      "wbcache.enu",
+      "wbdbase.enu"
+    ],
+    "indexsrv_language_english_us_reg": [
+      "HKCR,\"CLSID\\{369647e0-17b0-11ce-9950-00aa004bbb1f}\",\"\",0x00000000,\"Neutral Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{369647e0-17b0-11ce-9950-00aa004bbb1f}\\InprocServer32\",\"\",0x00000000,\"query.dll\"",
+      "HKCR,\"CLSID\\{eeed4c20-7f1b-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"English_US Stemmer Resources\"",
+      "HKCR,\"CLSID\\{eeed4c20-7f1b-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_US\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_US\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_US\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\English_US\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_US\",\"Locale\",0x00010001,1033",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_US\",\"NoiseFile\",0x00000002,\"noise.enu\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_US\",\"StemmerClass\",0x00000000,\"{eeed4c20-7f1b-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Neutral\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Neutral\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Neutral\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Neutral\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Neutral\",\"Locale\",0x00010001,0",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Neutral\",\"NoiseFile\",0x00000002,\"noise.dat\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Neutral\",\"StemmerClass\",0x00000000,\"\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Neutral\",\"WBreakerClass\",0x00000000,\"{369647e0-17b0-11ce-9950-00aa004bbb1f}\""
+    ],
+    "indexsrv_language_french_french_files": [
+      "noise.fra,,,16",
+      "wbcache.fra",
+      "wbdbase.fra"
+    ],
+    "indexsrv_language_french_french_reg": [
+      "HKCR,\"CLSID\\{2a6eb050-7f1c-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"French_French Stemmer Resources\"",
+      "HKCR,\"CLSID\\{2a6eb050-7f1c-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{59e09848-8099-101b-8df3-00000b65c3b5}\",\"\",0x00000000,\"French_French Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{59e09848-8099-101b-8df3-00000b65c3b5}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\French_French\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\French_French\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\French_French\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\French_French\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\French_French\",\"Locale\",0x00010001,1036",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\French_French\",\"NoiseFile\",0x00000002,\"noise.fra\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\French_French\",\"StemmerClass\",0x00000000,\"{2a6eb050-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\French_French\",\"WBreakerClass\",0x00000000,\"{59e09848-8099-101b-8df3-00000b65c3b5}\""
+    ],
+    "indexsrv_language_german_german_files": [
+      "noise.deu,,,16",
+      "wbcache.deu",
+      "wbdbase.deu"
+    ],
+    "indexsrv_language_german_german_reg": [
+      "HKCR,\"CLSID\\{510a4910-7f1c-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"German_German Stemmer Resources\"",
+      "HKCR,\"CLSID\\{510a4910-7f1c-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{9b08e210-e51b-11cd-bc7f-00aa003db18e}\",\"\",0x00000000,\"German_German Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{9b08e210-e51b-11cd-bc7f-00aa003db18e}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\German_German\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\German_German\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\German_German\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\German_German\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\German_German\",\"Locale\",0x00010001,1031",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\German_German\",\"NoiseFile\",0x00000002,\"noise.deu\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\German_German\",\"StemmerClass\",0x00000000,\"{510a4910-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\German_German\",\"WBreakerClass\",0x00000000,\"{9b08e210-e51b-11cd-bc7f-00aa003db18e}\""
+    ],
+    "indexsrv_language_italian_italian_files": [
+      "noise.ita,,,16",
+      "wbcache.ita",
+      "wbdbase.ita"
+    ],
+    "indexsrv_language_italian_italian_reg": [
+      "HKCR,\"CLSID\\{6d36ce10-7f1c-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"Italian_Italian Stemmer Resources\"",
+      "HKCR,\"CLSID\\{6d36ce10-7f1c-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{fd86b5d0-12c6-11ce-bd31-00aa004bbb1f}\",\"\",0x00000000,\"Italian_Italian Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{fd86b5d0-12c6-11ce-bd31-00aa004bbb1f}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Italian_Italian\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Italian_Italian\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Italian_Italian\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Italian_Italian\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Italian_Italian\",\"Locale\",0x00010001,1040",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Italian_Italian\",\"NoiseFile\",0x00000002,\"noise.ita\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Italian_Italian\",\"StemmerClass\",0x00000000,\"{6d36ce10-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Italian_Italian\",\"WBreakerClass\",0x00000000,\"{fd86b5d0-12c6-11ce-bd31-00aa004bbb1f}\""
+    ],
+    "indexsrv_language_japanese_default_files": [
+      "msir3jp.dll",
+      "msir3jp.lex",
+      "noise.jpn,,,16"
+    ],
+    "indexsrv_language_japanese_default_reg": [
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\",\"\",0x00000000,\"Japanese_Default Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\\InprocServer32\",\"\",0x00000000,\"msir3jp.dll\"",
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\\InprocServer32\",\"ThreadingModel\",0x00000000,\"Both\"",
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\\NotInsertable\"",
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\\ProgID\",\"\",0x00000000,\"NLG.Japanese Wordbreaker.4\"",
+      "HKCR,\"CLSID\\{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\\VersionIndependentProgID\",\"\",0x00000000,\"NLIR.Wordbreaker\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\",\"\",0x00000000,\"Japanese_Default Stemmer Resources\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\\InprocServer32\",\"\",0x00000000,\"msir3jp.dll\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\\InprocServer32\",\"ThreadingModel\",0x00000000,\"Both\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\\NotInsertable\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\\ProgID\",\"\",0x00000000,\"NLG.Japanese Stemmer.4\"",
+      "HKCR,\"CLSID\\{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\\VersionIndependentProgID\",\"\",0x00000000,\"NLIR.Stemmer\"",
+      "HKCR,\"NLG.Japanese Stemmer\",\"\",0x00000000,\"Japanese_Default Stemmer Class\"",
+      "HKCR,\"NLG.Japanese Stemmer.4\",\"\",0x00000000,\"Japanese_Default Stemmer Class\"",
+      "HKCR,\"NLG.Japanese Stemmer.4\\CLSID\",\"\",0x00000000,\"{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\"",
+      "HKCR,\"NLG.Japanese Stemmer\\CLSID\",\"\",0x00000000,\"{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\"",
+      "HKCR,\"NLG.Japanese Wordbreaker\",\"\",0x00000000,\"Japanese_Default Word Breaker Class\"",
+      "HKCR,\"NLG.Japanese Wordbreaker.4\",\"\",0x00000000,\"Japanese_Default Word Breaker Class\"",
+      "HKCR,\"NLG.Japanese Wordbreaker.4\\CLSID\",\"\",0x00000000,\"{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\"",
+      "HKCR,\"NLG.Japanese Wordbreaker\\CLSID\",\"\",0x00000000,\"{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Japanese_Default\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Japanese_Default\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Japanese_Default\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Japanese_Default\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\",\"Locale\",0x00010001,1041",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\",\"NoiseFile\",0x00000002,\"noise.jpn\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\",\"StemmerClass\",0x00000000,\"{CA2043A8-64C9-48ed-AB7E-BB5BBF735D2B}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\",\"StemmerDictionary\",0x00000000,\"msir3jp.lex\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\",\"WBreakerClass\",0x00000000,\"{BE41F4E6-9EAD-498f-A473-F3CA66F9BE8B}\""
+    ],
+    "indexsrv_language_korean_default_files": [
+      "korwbrkr.dll",
+      "korwbrkr.lex",
+      "noise.kor,,,16"
+    ],
+    "indexsrv_language_korean_default_reg": [
+      "HKCR,\"CLSID\\{31b7c920-2880-11d0-8d51-00a0c908dbf1}\",\"\",0x00000000,\"Korean_Default Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{31b7c920-2880-11d0-8d51-00a0c908dbf1}\\InprocServer32\",\"\",0x00000000,\"korwbrkr.dll\"",
+      "HKCR,\"CLSID\\{37c84fa0-d3db-11d0-8d51-00a0c908dbf1}\",\"\",0x00000000,\"Korean_Default Stemmer Resources\"",
+      "HKCR,\"CLSID\\{37c84fa0-d3db-11d0-8d51-00a0c908dbf1}\\InprocServer32\",\"\",0x00000000,\"korwbrkr.dll\"",
+      "HKCR,\"CLSID\\{37c84fa0-d3db-11d0-8d51-00a0c908dbf1}\\InprocServer32\",\"ThreadingModel\",0x00000000,\"Both\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Korean_Default\",\"Locale\",0x00010001,1042",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Korean_Default\",\"NoiseFile\",0x00000002,\"noise.kor\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"StemmerClass\",0x00000000,\"{37c84fa0-d3db-11d0-8d51-00a0c908dbf1}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Korean_Default\",\"StemmerDictionary\",0x00000000,\"korwbrkr.lex\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Korean_Default\",\"WBreakerClass\",0x00000000,\"{31b7c920-2880-11d0-8d51-00a0c908dbf1}\""
+    ],
+    "indexsrv_language_spanish_modern_files": [
+      "noise.esn,,,16",
+      "wbcache.esn",
+      "wbdbase.esn"
+    ],
+    "indexsrv_language_spanish_modern_reg": [
+      "HKCR,\"CLSID\\{0285b5c0-12c7-11ce-bd31-00aa004bbb1f}\",\"\",0x00000000,\"Spanish_Modern Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{0285b5c0-12c7-11ce-bd31-00aa004bbb1f}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{b0516ff0-7f1c-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"Spanish_Modern Stemmer Resources\"",
+      "HKCR,\"CLSID\\{b0516ff0-7f1c-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Spanish_Modern\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Spanish_Modern\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Spanish_Modern\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Spanish_Modern\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Spanish_Modern\",\"Locale\",0x00010001,3082",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Spanish_Modern\",\"NoiseFile\",0x00000002,\"noise.esn\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Spanish_Modern\",\"StemmerClass\",0x00000000,\"{b0516ff0-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Spanish_Modern\",\"WBreakerClass\",0x00000000,\"{0285b5c0-12c7-11ce-bd31-00aa004bbb1f}\""
+    ],
+    "indexsrv_language_swedish_default_files": [
+      "noise.sve,,,16",
+      "wbcache.sve",
+      "wbdbase.sve"
+    ],
+    "indexsrv_language_swedish_default_reg": [
+      "HKCR,\"CLSID\\{01c6b350-12c7-11ce-bd31-00aa004bbb1f}\",\"\",0x00000000,\"Swedish_Default Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{01c6b350-12c7-11ce-bd31-00aa004bbb1f}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKCR,\"CLSID\\{9478f640-7f1c-11ce-be57-00aa0051fe20}\",\"\",0x00000000,\"Swedish_Default Stemmer Resources\"",
+      "HKCR,\"CLSID\\{9478f640-7f1c-11ce-be57-00aa0051fe20}\\InprocServer32\",\"\",0x00000000,\"infosoft.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Swedish_Default\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Swedish_Default\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Swedish_Default\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Swedish_Default\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Swedish_Default\",\"Locale\",0x00010001,1053",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Swedish_Default\",\"NoiseFile\",0x00000002,\"noise.sve\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Swedish_Default\",\"StemmerClass\",0x00000000,\"{9478f640-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Swedish_Default\",\"WBreakerClass\",0x00000000,\"{01c6b350-12c7-11ce-bd31-00aa004bbb1f}\""
+    ],
+    "indexsrv_language_thai_default_files": [
+      "noise.Tha,,,16",
+      "Thawbrkr.dll"
+    ],
+    "indexsrv_language_thai_default_reg": [
+      "HKCR,\"CLSID\\{cca22cf4-59fe-11d1-bbff-00c04fb97fda}\",\"\",0x00000000,\"Thai_Default Word Breaker Resources\"",
+      "HKCR,\"CLSID\\{cca22cf4-59fe-11d1-bbff-00c04fb97fda}\\InprocServer32\",\"\",0x00000000,\"Thawbrkr.dll\"",
+      "HKCR,\"CLSID\\{cedc01c7-59fe-11d1-bbff-00c04fb97fda}\",\"\",0x00000000,\"Thai_Default Stemmer Resources\"",
+      "HKCR,\"CLSID\\{cedc01c7-59fe-11d1-bbff-00c04fb97fda}\\InprocServer32\",\"\",0x00000000,\"Thawbrkr.dll\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"ISAPIDefaultErrorFile\",0x00000000,\"/iissamples/issamples/DefError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"ISAPIHTXErrorFile\",0x00000000,\"/iissamples/issamples/HTXError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"ISAPIIDQErrorFile\",0x00000000,\"/iissamples/issamples/IDQError.htx\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"ISAPIRestrictionErrorFile\",0x00000000,\"/iissamples/issamples/ResError.htx\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Thai_Default\",\"Locale\",0x00010001,1054",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Thai_Default\",\"NoiseFile\",0x00000002,\"noise.Tha\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"StemmerClass\",0x00000000,\"{cedc01c7-59fe-11d1-bbff-00c04fb97fda}\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\ContentIndex\\Language\\Thai_Default\",\"WBreakerClass\",0x00000000,\"{cca22cf4-59fe-11d1-bbff-00c04fb97fda}\""
+    ],
+    "indian_fonts_remove": [
+      "Gautami.ttf",
+      "Kartika.ttf",
+      "latha.ttf",
+      "mangal.ttf",
+      "Raavi.ttf",
+      "Shruti.ttf",
+      "Tunga.ttf",
+      "Vrinda.ttf"
+    ],
+    "jpn_fonts_remove": [
+      "app932.fon",
+      "j8514fix.fon",
+      "j8514oem.fon",
+      "j8514sys.fon",
+      "jsmalle.fon",
+      "jsmallf.fon",
+      "jvgafix.fon",
+      "jvgasys.fon",
+      "msgothic.ttc",
+      "msmincho.ttc",
+      "vga932.fon"
+    ],
+    "kbd.lgfiles.remove.arabic": [
+      "kbda1.dll",
+      "kbda2.dll",
+      "kbda3.dll",
+      "kbddiv1.dll",
+      "kbddiv2.dll",
+      "kbdfa.dll",
+      "kbdsyr1.dll",
+      "kbdsyr2.dll",
+      "kbdurdu.dll",
+      "kbdusa.dll"
+    ],
+    "kbd.lgfiles.remove.hebrew": [
+      "kbdheb.dll"
+    ],
+    "kbd.lgfiles.remove.thai": [
+      "kbdth0.dll",
+      "kbdth1.dll",
+      "kbdth2.dll",
+      "kbdth3.dll"
+    ],
+    "kbd.lgreg.remove.arabic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000401\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000420\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000429\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000045a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000465\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010401\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001045a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010465\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00020401\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00050409\""
+    ],
+    "kbd.lgreg.remove.armenian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000042b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001042b\""
+    ],
+    "kbd.lgreg.remove.baltic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000425\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000426\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000427\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010426\""
+    ],
+    "kbd.lgreg.remove.centraleurope": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000405\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000415\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000418\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041A\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000424\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000081a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010405\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001040e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010415\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001041b\""
+    ],
+    "kbd.lgreg.remove.cyrillic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000402\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000419\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000422\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000423\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000042f\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000043f\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000440\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000444\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000450\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000082c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000843\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000c1a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010402\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010419\""
+    ],
+    "kbd.lgreg.remove.georgian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000437\""
+    ],
+    "kbd.lgreg.remove.greek": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00020408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00030408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00040408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00050408\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00060408\""
+    ],
+    "kbd.lgreg.remove.hebrew": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040d\""
+    ],
+    "kbd.lgreg.remove.indian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000439\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000445\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000446\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000447\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000449\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000044a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000044b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000044c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000044e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010439\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010445\""
+    ],
+    "kbd.lgreg.remove.thai": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001041e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0002041e\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0003041e\""
+    ],
+    "kbd.lgreg.remove.turkish": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041f\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000042c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001041f\""
+    ],
+    "kbd.lgreg.remove.vietnamese": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000042a\""
+    ],
+    "kbd.lgreg.remove.westerneurope": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000406\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000407\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000040f\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000410\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000413\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000414\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000416\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000041d\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000438\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000043a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000043b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000452\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000807\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000809\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000080a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000080c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000813\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000816\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000083b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000c0c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00001009\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000100c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00001809\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010407\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010409\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001040a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00010410\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001043a\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001043b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001080c\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0001083b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00011009\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00011809\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00020409\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0002083b\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00030409\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00040409\""
+    ],
+    "kor_fonts_remove": [
+      "app949.fon",
+      "batang.ttc",
+      "gulim.ttc",
+      "h8514fix.fon",
+      "h8514oem.fon",
+      "h8514sys.fon",
+      "hvgafix.fon",
+      "hvgasys.fon",
+      "vga949.fon"
+    ],
+    "language_collection.basic.install": [
+      "AddReg = indexsrv_language_english_us_reg,indexsrv_language_english_uk_reg",
+      "AddReg = indexsrv_language_french_french_reg,indexsrv_language_german_german_reg",
+      "AddReg = indexsrv_language_italian_italian_reg,indexsrv_language_swedish_default_reg",
+      "AddReg = indexsrv_language_spanish_modern_reg,indexsrv_language_dutch_dutch_reg",
+      "AddReg = NLS.LGReg.Install.Baltic,KBD.LGReg.Install.Baltic,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.CentralEurope,KBD.LGReg.Install.CentralEurope,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.Cyrillic,KBD.LGReg.Install.Cyrillic,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.Greek,KBD.LGReg.Install.Greek,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.Turkish,KBD.LGReg.Install.Turkish,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.WesternEurope,KBD.LGReg.Install.WesternEurope",
+      "CopyFiles = NLS.LGFiles.Install.Baltic,KBD.LGFiles.Baltic,Baltic_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.CentralEurope,KBD.LGFiles.CentralEurope,CentralEurope_Fonts,AGT.DLL.LGFiles.CentralEurope,AGT.HLP.LGFiles.CentralEurope",
+      "CopyFiles = NLS.LGFiles.Install.Cyrillic,KBD.LGFiles.Cyrillic,Cyrillic_Fonts,AGT.DLL.LGFiles.Cyrillic,AGT.HLP.LGFiles.Cyrillic",
+      "CopyFiles = NLS.LGFiles.Install.Greek,KBD.LGFiles.Greek,Greek_Fonts,AGT.DLL.LGFiles.Greek,AGT.HLP.LGFiles.Greek",
+      "CopyFiles = NLS.LGFiles.Install.Turkish,KBD.LGFiles.Turkish,Turkish_Fonts,AGT.DLL.LGFiles.Turkish,AGT.HLP.LGFiles.Turkish",
+      "CopyFiles = NLS.LGFiles.Install.WesternEurope,KBD.LGFiles.WesternEurope,WesternEurope_Fonts,AGT.DLL.LGFiles.WesternEurope,AGT.HLP.LGFiles.WesternEurope"
+    ],
+    "language_collection.complex.install": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "language_collection.complex.remove": [
+      "AddReg = NLS.LGReg.Remove.Arabic",
+      "AddReg = NLS.LGReg.Remove.Armenian",
+      "AddReg = NLS.LGReg.Remove.Georgian",
+      "AddReg = NLS.LGReg.Remove.Hebrew",
+      "AddReg = NLS.LGReg.Remove.Indian",
+      "AddReg = NLS.LGReg.Remove.Thai",
+      "AddReg = NLS.LGReg.Remove.Vietnamese",
+      "DelFiles = indexsrv_language_Thai_default_files",
+      "DelFiles = KBD.LGFiles.Armenian,Georgian_Fonts_Remove",
+      "DelFiles = KBD.LGFiles.Georgian,Georgian_Fonts_Remove",
+      "DelFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts_Remove",
+      "DelFiles = NLS.LGFiles.Remove.Arabic,KBD.LGFiles.Remove.Arabic,Arabic_Fonts_Remove,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "DelFiles = NLS.LGFiles.Remove.Hebrew,KBD.LGFiles.Remove.Hebrew,Hebrew_Fonts_Remove,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "DelFiles = NLS.LGFiles.Remove.Indian,KBD.LGFiles.Indian,Indian_Fonts_Remove",
+      "DelFiles = NLS.LGFiles.Remove.Thai,KBD.LGFiles.Remove.Thai,Thai_Fonts_Remove,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai",
+      "DelReg = KBD.LGReg.Remove.Armenian,Georgian.Fonts.Reg",
+      "DelReg = KBD.LGReg.Remove.Georgian,Georgian.Fonts.Reg",
+      "DelReg = KBD.LGReg.Remove.Indian,LPK.LGReg.Remove.Indian,Indian.Fonts.Reg",
+      "DelReg = KBD.LGReg.Remove.Vietnamese,LPK.LGReg.Remove.Vietnamese",
+      "DelReg = LPK.LGReg.Remove.Arabic,Fonts.LGReg.Remove.Arabic,KBD.LGReg.Install.Arabic",
+      "DelReg = LPK.LGReg.Remove.Hebrew,Fonts.LGReg.Remove.Hebrew,KBD.LGReg.Install.Hebrew",
+      "DelReg = LPK.LGReg.Remove.Thai,Fonts.LGReg.Remove.Thai,KBD.LGReg.Install.Thai",
+      "DelReg = uninstall_indexsrv_language_Thai_default_reg"
+    ],
+    "language_collection.extended.install": [
+      "AddReg = indexsrv_language_chinese_simplified_reg",
+      "AddReg = indexsrv_language_chinese_traditional_reg",
+      "AddReg = indexsrv_language_japanese_default_reg",
+      "AddReg = indexsrv_language_korean_default_reg",
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "CopyFiles = indexsrv_language_chinese_simplified_files",
+      "CopyFiles = indexsrv_language_chinese_traditional_files",
+      "CopyFiles = indexsrv_language_japanese_default_files",
+      "CopyFiles = indexsrv_language_korean_default_files",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS,AGT.DLL.LGFiles.CHS,AGT.HLP.LGFiles.CHS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME,AGT.DLL.LGFiles.CHT,AGT.HLP.LGFiles.CHT",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC,AGT.DLL.LGFiles.Japanese,AGT.HLP.LGFiles.Japanese",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,AGT.DLL.LGFiles.Korean,AGT.HLP.LGFiles.Korean,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ],
+    "language_collection.extended.remove": [
+      "AddReg = NLS.LGReg.Remove.CHS,IME.LGReg.Remove.CHS.Add",
+      "AddReg = NLS.LGReg.Remove.CHT,IME.LGReg.Remove.CHT.Add",
+      "AddReg = NLS.LGReg.Remove.Japanese",
+      "AddReg = NLS.LGReg.Remove.Korean",
+      "DelReg = Fonts.LGReg.Remove.CHS,IME.LGReg.Remove.CHS,Console.LGReg.Remove.CHS",
+      "DelReg = Fonts.LGReg.Remove.CHT,IME.LGReg.Remove.CHT,Console.LGReg.Remove.CHT",
+      "DelReg = Fonts.LGReg.Remove.Japanese,IME.LGReg.Remove.Japanese,Console.LGReg.Remove.Japanese",
+      "DelReg = Fonts.LGReg.Remove.Korean,IME.LGReg.Remove.Korean,Console.LGReg.Remove.Korean",
+      "DelReg = UNINSTALL_IMM",
+      "DelReg = uninstall_indexsrv_language_chinese_simplified_reg",
+      "DelReg = uninstall_indexsrv_language_chinese_traditional_reg",
+      "DelReg = uninstall_indexsrv_language_japanese_default_reg",
+      "DelReg = uninstall_indexsrv_language_korean_default_reg",
+      "DelReg = UNINSTALL_SURROGATE"
+    ],
+    "lg_install_1": [
+      "AddReg = indexsrv_language_english_us_reg,indexsrv_language_english_uk_reg",
+      "AddReg = indexsrv_language_french_french_reg,indexsrv_language_german_german_reg",
+      "AddReg = indexsrv_language_italian_italian_reg,indexsrv_language_swedish_default_reg",
+      "AddReg = indexsrv_language_spanish_modern_reg,indexsrv_language_dutch_dutch_reg",
+      "AddReg = NLS.LGReg.Install.WesternEurope,KBD.LGReg.Install.WesternEurope",
+      "CopyFiles = NLS.LGFiles.Install.WesternEurope,KBD.LGFiles.WesternEurope,WesternEurope_Fonts,AGT.DLL.LGFiles.WesternEurope,AGT.HLP.LGFiles.WesternEurope"
+    ],
+    "lg_install_10": [
+      "AddReg = indexsrv_language_chinese_simplified_reg",
+      "AddReg = indexsrv_language_chinese_traditional_reg",
+      "AddReg = indexsrv_language_japanese_default_reg",
+      "AddReg = indexsrv_language_korean_default_reg",
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "CopyFiles = indexsrv_language_chinese_simplified_files",
+      "CopyFiles = indexsrv_language_chinese_traditional_files",
+      "CopyFiles = indexsrv_language_japanese_default_files",
+      "CopyFiles = indexsrv_language_korean_default_files",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS,AGT.DLL.LGFiles.CHS,AGT.HLP.LGFiles.CHS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME,AGT.DLL.LGFiles.CHT,AGT.HLP.LGFiles.CHT",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC,AGT.DLL.LGFiles.Japanese,AGT.HLP.LGFiles.Japanese",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,AGT.DLL.LGFiles.Korean,AGT.HLP.LGFiles.Korean,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ],
+    "lg_install_11": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_12": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_13": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_14": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_15": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_16": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_17": [
+      "AddReg = indexsrv_language_Thai_default_reg",
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = indexsrv_language_Thai_default_files",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts,AGT.DLL.LGFiles.Arabic,AGT.HLP.LGFiles.Arabic",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts,AGT.DLL.LGFiles.Hebrew,AGT.HLP.LGFiles.Hebrew",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts,AGT.DLL.LGFiles.Thai,AGT.HLP.LGFiles.Thai"
+    ],
+    "lg_install_2": [
+      "AddReg = NLS.LGReg.Install.CentralEurope,KBD.LGReg.Install.CentralEurope,Font.NonCP1252.Substitutes",
+      "CopyFiles = NLS.LGFiles.Install.CentralEurope,KBD.LGFiles.CentralEurope,CentralEurope_Fonts,AGT.DLL.LGFiles.CentralEurope,AGT.HLP.LGFiles.CentralEurope"
+    ],
+    "lg_install_3": [
+      "AddReg = NLS.LGReg.Install.Baltic,KBD.LGReg.Install.Baltic,Font.NonCP1252.Substitutes",
+      "CopyFiles = NLS.LGFiles.Install.Baltic,KBD.LGFiles.Baltic,Baltic_Fonts"
+    ],
+    "lg_install_4": [
+      "AddReg = NLS.LGReg.Install.Greek,KBD.LGReg.Install.Greek,Font.NonCP1252.Substitutes",
+      "CopyFiles = NLS.LGFiles.Install.Greek,KBD.LGFiles.Greek,Greek_Fonts,AGT.DLL.LGFiles.Greek,AGT.HLP.LGFiles.Greek"
+    ],
+    "lg_install_5": [
+      "AddReg = NLS.LGReg.Install.Cyrillic,KBD.LGReg.Install.Cyrillic,Font.NonCP1252.Substitutes",
+      "CopyFiles = NLS.LGFiles.Install.Cyrillic,KBD.LGFiles.Cyrillic,Cyrillic_Fonts,AGT.DLL.LGFiles.Cyrillic,AGT.HLP.LGFiles.Cyrillic"
+    ],
+    "lg_install_6": [
+      "AddReg = NLS.LGReg.Install.Turkish,KBD.LGReg.Install.Turkish,Font.NonCP1252.Substitutes",
+      "CopyFiles = NLS.LGFiles.Install.Turkish,KBD.LGFiles.Turkish,Turkish_Fonts,AGT.DLL.LGFiles.Turkish,AGT.HLP.LGFiles.Turkish"
+    ],
+    "lg_install_7": [
+      "AddReg = indexsrv_language_chinese_simplified_reg",
+      "AddReg = indexsrv_language_chinese_traditional_reg",
+      "AddReg = indexsrv_language_japanese_default_reg",
+      "AddReg = indexsrv_language_korean_default_reg",
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "CopyFiles = indexsrv_language_chinese_simplified_files",
+      "CopyFiles = indexsrv_language_chinese_traditional_files",
+      "CopyFiles = indexsrv_language_japanese_default_files",
+      "CopyFiles = indexsrv_language_korean_default_files",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS,AGT.DLL.LGFiles.CHS,AGT.HLP.LGFiles.CHS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME,AGT.DLL.LGFiles.CHT,AGT.HLP.LGFiles.CHT",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC,AGT.DLL.LGFiles.Japanese,AGT.HLP.LGFiles.Japanese",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,AGT.DLL.LGFiles.Korean,AGT.HLP.LGFiles.Korean,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ],
+    "lg_install_8": [
+      "AddReg = indexsrv_language_chinese_simplified_reg",
+      "AddReg = indexsrv_language_chinese_traditional_reg",
+      "AddReg = indexsrv_language_japanese_default_reg",
+      "AddReg = indexsrv_language_korean_default_reg",
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "CopyFiles = indexsrv_language_chinese_simplified_files",
+      "CopyFiles = indexsrv_language_chinese_traditional_files",
+      "CopyFiles = indexsrv_language_japanese_default_files",
+      "CopyFiles = indexsrv_language_korean_default_files",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS,AGT.DLL.LGFiles.CHS,AGT.HLP.LGFiles.CHS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME,AGT.DLL.LGFiles.CHT,AGT.HLP.LGFiles.CHT",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC,AGT.DLL.LGFiles.Japanese,AGT.HLP.LGFiles.Japanese",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,AGT.DLL.LGFiles.Korean,AGT.HLP.LGFiles.Korean,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ],
+    "lg_install_9": [
+      "AddReg = indexsrv_language_chinese_simplified_reg",
+      "AddReg = indexsrv_language_chinese_traditional_reg",
+      "AddReg = indexsrv_language_japanese_default_reg",
+      "AddReg = indexsrv_language_korean_default_reg",
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "CopyFiles = indexsrv_language_chinese_simplified_files",
+      "CopyFiles = indexsrv_language_chinese_traditional_files",
+      "CopyFiles = indexsrv_language_japanese_default_files",
+      "CopyFiles = indexsrv_language_korean_default_files",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS,AGT.DLL.LGFiles.CHS,AGT.HLP.LGFiles.CHS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME,AGT.DLL.LGFiles.CHT,AGT.HLP.LGFiles.CHT",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC,AGT.DLL.LGFiles.Japanese,AGT.HLP.LGFiles.Japanese",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,AGT.DLL.LGFiles.Korean,AGT.HLP.LGFiles.Korean,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ],
+    "lg_remove_10": [
+      "AddReg = IME.LGReg.Remove.CHS.Add"
+    ],
+    "lg_remove_7": [
+      "AddReg = IME.LGReg.Remove.CHS.Add"
+    ],
+    "lg_remove_8": [
+      "AddReg = IME.LGReg.Remove.CHS.Add"
+    ],
+    "lg_remove_9": [
+      "AddReg = IME.LGReg.Remove.CHS.Add"
+    ],
+    "lpk.lgreg.remove.arabic": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",\"ARABIC\",0x00010001,0"
+    ],
+    "lpk.lgreg.remove.hebrew": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",\"HEBREW\",0x00010001,0"
+    ],
+    "lpk.lgreg.remove.indian": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",\"INDIAN\",0x00010001,4"
+    ],
+    "lpk.lgreg.remove.thai": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",\"THAI\",0x00010001,1"
+    ],
+    "lpk.lgreg.remove.vietnamese": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",\"VIETNAMESE\",0x00010001,3"
+    ],
+    "nls.cpremove.10001": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10001,,"
+    ],
+    "nls.cpremove.10002": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10002,,"
+    ],
+    "nls.cpremove.10003": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10003,,"
+    ],
+    "nls.cpremove.10004": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10004,,"
+    ],
+    "nls.cpremove.10005": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10005,,"
+    ],
+    "nls.cpremove.10006": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10006,,"
+    ],
+    "nls.cpremove.10007": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10007,,"
+    ],
+    "nls.cpremove.10008": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10008,,"
+    ],
+    "nls.cpremove.10010": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10010,,"
+    ],
+    "nls.cpremove.10017": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10017,,"
+    ],
+    "nls.cpremove.10021": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10021,,"
+    ],
+    "nls.cpremove.10029": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10029,,"
+    ],
+    "nls.cpremove.10079": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10079,,"
+    ],
+    "nls.cpremove.10081": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10081,,"
+    ],
+    "nls.cpremove.10082": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10082,,"
+    ],
+    "nls.cpremove.1026": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1026,,"
+    ],
+    "nls.cpremove.1047": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1047,,"
+    ],
+    "nls.cpremove.1140": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1140,,"
+    ],
+    "nls.cpremove.1141": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1141,,"
+    ],
+    "nls.cpremove.1142": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1142,,"
+    ],
+    "nls.cpremove.1143": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1143,,"
+    ],
+    "nls.cpremove.1144": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1144,,"
+    ],
+    "nls.cpremove.1145": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1145,,"
+    ],
+    "nls.cpremove.1146": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1146,,"
+    ],
+    "nls.cpremove.1147": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1147,,"
+    ],
+    "nls.cpremove.1148": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1148,,"
+    ],
+    "nls.cpremove.1149": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,1149,,"
+    ],
+    "nls.cpremove.20000": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20000,,"
+    ],
+    "nls.cpremove.20001": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20001,,"
+    ],
+    "nls.cpremove.20002": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20002,,"
+    ],
+    "nls.cpremove.20003": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20003,,"
+    ],
+    "nls.cpremove.20004": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20004,,"
+    ],
+    "nls.cpremove.20005": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20005,,"
+    ],
+    "nls.cpremove.20105": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20105,,"
+    ],
+    "nls.cpremove.20106": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20106,,"
+    ],
+    "nls.cpremove.20107": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20107,,"
+    ],
+    "nls.cpremove.20108": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20108,,"
+    ],
+    "nls.cpremove.20127": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20127,,"
+    ],
+    "nls.cpremove.20269": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20269,,"
+    ],
+    "nls.cpremove.20273": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20273,,"
+    ],
+    "nls.cpremove.20277": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20277,,"
+    ],
+    "nls.cpremove.20278": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20278,,"
+    ],
+    "nls.cpremove.20280": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20280,,"
+    ],
+    "nls.cpremove.20284": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20284,,"
+    ],
+    "nls.cpremove.20285": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20285,,"
+    ],
+    "nls.cpremove.20290": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20290,,"
+    ],
+    "nls.cpremove.20297": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20297,,"
+    ],
+    "nls.cpremove.20420": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20420,,"
+    ],
+    "nls.cpremove.20423": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20423,,"
+    ],
+    "nls.cpremove.20424": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20424,,"
+    ],
+    "nls.cpremove.20833": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20833,,"
+    ],
+    "nls.cpremove.20838": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20838,,"
+    ],
+    "nls.cpremove.20866": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20866,,"
+    ],
+    "nls.cpremove.20871": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20871,,"
+    ],
+    "nls.cpremove.20880": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20880,,"
+    ],
+    "nls.cpremove.20905": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20905,,"
+    ],
+    "nls.cpremove.20924": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20924,,"
+    ],
+    "nls.cpremove.20932": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20932,,"
+    ],
+    "nls.cpremove.20936": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20936,,"
+    ],
+    "nls.cpremove.20949": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20949,,"
+    ],
+    "nls.cpremove.21025": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,21025,,"
+    ],
+    "nls.cpremove.21027": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,21027,,"
+    ],
+    "nls.cpremove.21866": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,21866,,"
+    ],
+    "nls.cpremove.28591": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28591,,"
+    ],
+    "nls.cpremove.28592": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28592,,"
+    ],
+    "nls.cpremove.28593": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28593,,"
+    ],
+    "nls.cpremove.28594": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28594,,"
+    ],
+    "nls.cpremove.28595": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28595,,"
+    ],
+    "nls.cpremove.28596": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28596,,"
+    ],
+    "nls.cpremove.28597": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28597,,"
+    ],
+    "nls.cpremove.28598": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28598,,"
+    ],
+    "nls.cpremove.28599": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28599,,"
+    ],
+    "nls.cpremove.28605": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28605,,"
+    ],
+    "nls.cpremove.37": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,37,,"
+    ],
+    "nls.cpremove.38598": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,38598,,"
+    ],
+    "nls.cpremove.500": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,500,,"
+    ],
+    "nls.cpremove.54936": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,54936,,"
+    ],
+    "nls.cpremove.708": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,708,,"
+    ],
+    "nls.cpremove.858": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,858,,"
+    ],
+    "nls.cpremove.860": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,860,,"
+    ],
+    "nls.cpremove.861": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,861,,"
+    ],
+    "nls.cpremove.863": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,863,,"
+    ],
+    "nls.cpremove.864": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,864,,"
+    ],
+    "nls.cpremove.865": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,865,,"
+    ],
+    "nls.cpremove.869": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,869,,"
+    ],
+    "nls.cpremove.870": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,870,,"
+    ],
+    "nls.cpremove.875": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,875,,"
+    ],
+    "nls.lgfiles.remove.arabic": [
+      "c_10004.nls",
+      "C_28596.NLS",
+      "c_708.nls",
+      "c_864.nls"
+    ],
+    "nls.lgfiles.remove.baltic": [
+      "C_28594.NLS"
+    ],
+    "nls.lgfiles.remove.centraleurope": [
+      "c_10010.nls",
+      "c_10029.nls",
+      "c_10082.nls"
+    ],
+    "nls.lgfiles.remove.chs": [
+      "c_10008.nls",
+      "c_20000.nls",
+      "c_20932.nls",
+      "c_20936.nls",
+      "c_20949.nls",
+      "c_is2022.dll"
+    ],
+    "nls.lgfiles.remove.cht": [
+      "big5.nls",
+      "c_10002.nls",
+      "c_20000.nls",
+      "c_20932.nls",
+      "c_20936.nls",
+      "c_20949.nls",
+      "c_is2022.dll"
+    ],
+    "nls.lgfiles.remove.cyrillic": [
+      "c_10007.nls",
+      "c_10017.nls",
+      "C_28595.NLS"
+    ],
+    "nls.lgfiles.remove.greek": [
+      "c_10006.nls",
+      "C_28597.NLS",
+      "c_869.nls",
+      "c_875.nls"
+    ],
+    "nls.lgfiles.remove.hebrew": [
+      "c_10005.nls",
+      "c_28598.nls"
+    ],
+    "nls.lgfiles.remove.indian": [
+      "c_iscii.dll"
+    ],
+    "nls.lgfiles.remove.japanese": [
+      "c_10001.nls",
+      "c_20000.nls",
+      "c_20290.nls",
+      "c_20932.nls",
+      "c_20936.nls",
+      "c_20949.nls",
+      "c_21027.nls",
+      "c_is2022.dll",
+      "ftlx0411.dll",
+      "xjis.nls"
+    ],
+    "nls.lgfiles.remove.korean": [
+      "c_10003.nls",
+      "c_20000.nls",
+      "c_20932.nls",
+      "c_20936.nls",
+      "c_20949.nls",
+      "c_is2022.dll",
+      "ksc.nls"
+    ],
+    "nls.lgfiles.remove.thai": [
+      "c_10021.nls",
+      "ftlx041e.dll"
+    ],
+    "nls.lgfiles.remove.turkish": [
+      "c_10081.nls",
+      "c_28599.nls"
+    ],
+    "nls.lgreg.remove.arabic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",d,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10004,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28596,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,708,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,864,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000401,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000420,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000429,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000045a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000465,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000801,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c01,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001001,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001401,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001801,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001c01,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002001,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002401,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002801,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002c01,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003001,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003401,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003801,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003c01,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00004001,,"
+    ],
+    "nls.lgreg.remove.armenian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",11,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000042b,,"
+    ],
+    "nls.lgreg.remove.baltic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",3,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28594,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage, 865,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000425,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000426,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000427,,"
+    ],
+    "nls.lgreg.remove.centraleurope": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",2,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",0001040e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10010,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10029,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10082,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28592,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000405,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000415,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000418,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000424,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000081a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000101a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000141a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000181a,,"
+    ],
+    "nls.lgreg.remove.chs": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",a,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00020804,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00021004,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10008,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20000,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20932,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20949,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50220,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50221,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50222,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50225,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50227,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50229,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,52936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,54936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000804,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001004,,"
+    ],
+    "nls.lgreg.remove.cht": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",9,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00021404,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00030404,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10002,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20000,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20932,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20949,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50220,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50221,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50222,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50225,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50227,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50229,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,52936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000404,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c04,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001404,,"
+    ],
+    "nls.lgreg.remove.cyrillic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",5,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10007,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10017,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20866,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,21866,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28595,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000402,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000419,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000422,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000423,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000042f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000043f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000440,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000444,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000450,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000082c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000843,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c1a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001c1a,,"
+    ],
+    "nls.lgreg.remove.georgian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",10,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00010437,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000437,,"
+    ],
+    "nls.lgreg.remove.greek": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",4,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10006,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28597,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage, 869,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage, 875,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000408,,"
+    ],
+    "nls.lgreg.remove.hebrew": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10005,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28598,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,38598,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040d,,"
+    ],
+    "nls.lgreg.remove.indian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57002,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57003,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57004,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57005,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57006,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57007,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57008,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57009,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57010,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,57011,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000439,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000445,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000446,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000447,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000449,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000044a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000044b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000044c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000044e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000044f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000457,,"
+    ],
+    "nls.lgreg.remove.japanese": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Codepage\",10001,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Codepage\",20290,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Codepage\",21027,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",7,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\",00000411,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20000,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20932,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20949,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50220,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50221,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50222,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50225,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50227,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50229,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,52936,,"
+    ],
+    "nls.lgreg.remove.korean": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",8,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10003,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20000,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20932,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20949,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50220,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50221,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50222,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50225,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50227,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,50229,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,51949,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,52936,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000412,,"
+    ],
+    "nls.lgreg.remove.thai": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10021,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041e,,"
+    ],
+    "nls.lgreg.remove.turkish": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",6,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10081,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage, 1026,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20905,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28593,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,28599,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000042c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000443,,"
+    ],
+    "nls.lgreg.remove.vietnamese": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000042a,,"
+    ],
+    "nls.lgreg.remove.westerneurope": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Language Groups\",1,,",
+      "HKLM,\"System\\CurrentControlSet\\Control\\NLS\\Locale\\Alternate Sorts\",00010407,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,10079,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,20127,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,37,,c_037.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,500,,c_500.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,860,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,861,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,863,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Codepage,865,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000403,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000406,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000407,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000409,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000040f,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000410,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000413,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000414,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000416,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000041d,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000421,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000042d,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000432,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000434,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000435,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000436,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000438,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000043a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000043b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000043e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000441,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000452,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000456,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000046b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000046c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000481,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000807,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000809,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000080a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000080c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000810,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000813,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000814,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000816,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000081d,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000083b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000083e,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000086b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c07,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c09,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c0a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c0c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c3b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000c6b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001007,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001009,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000100a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000100c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000103b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001407,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001409,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000140a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000140c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000143b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001809,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000180a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000180c,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000183b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001c09,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001c0a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00001c3b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002009,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000200a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000203b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002409,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000240a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000243b,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002809,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000280a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002c09,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00002c0a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003009,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000300a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003409,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000340a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000380a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00003c0a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000400a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000440a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000480a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00004c0a,,",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000500a,,"
+    ],
+    "sourcedisksfiles": [
+      "agt0401.dll = 1,,,,,,,0,0",
+      "agt0401.hlp = 1,,,,,,,0,0",
+      "agt0404.dll = 1,,,,,,,0,0",
+      "agt0404.hlp = 1,,,,,,,0,0",
+      "agt040d.dll = 1,,,,,,,0,0",
+      "agt040d.hlp = 1,,,,,,,0,0",
+      "agt0411.dll = 1,,,,,,,0,0",
+      "agt0411.hlp = 1,,,,,,,0,0",
+      "agt0412.dll = 1,,,,,,,0,0",
+      "agt0412.hlp = 1,,,,,,,0,0",
+      "agt0804.dll = 1,,,,,,,0,0",
+      "agt0804.hlp = 1,,,,,,,0,0",
+      "chajei.ime = 107,,,,,,,0,0",
+      "CHTMBX.DLL = 107,,,,,,,0,0",
+      "CHTSKDIC.DLL = 107,,,,,,,0,0",
+      "CHTSKF.DLL = 107,,,,,,,0,0",
+      "CINTIME.DLL = 107,,,,,,,0,0",
+      "CINTLGNT.IME = 107,,,,,,,0,0",
+      "CINTSETP.EXE = 107,,,,,,,0,0",
+      "cplexe.exe = 107,,,,,,,0,0",
+      "dayi.ime = 107,,,,,,,0,0",
+      "imekr61.ime = 107,,,,,,,0,0",
+      "imekrcic.dll = 107,,,,,,,0,0",
+      "imekrmbx.dll = 107,,,,,,,0,0",
+      "imjp81.ime = 107,,,,,,,0,0",
+      "imjp81k.dll = 107,,,,,,,0,0",
+      "imjpcd.dic = 107,,,,,,,0,0",
+      "imjpcic.dll = 107,,,,,,,0,0",
+      "imjpcus.dll = 107,,,,,,,0,0",
+      "imjpdct.dll = 107,,,,,,,0,0",
+      "imjpdct.exe = 107,,,,,,,0,0",
+      "imjpdsvr.exe = 107,,,,,,,0,0",
+      "imjpinst.exe = 107,,,,,,,0,0",
+      "imjpinst.ini = 107,,,,,,,0,0",
+      "imjpmig.exe = 107,,,,,,,0,0",
+      "imjprw.exe = 107,,,,,,,0,0",
+      "imjputy.exe = 107,,,,,,,0,0",
+      "imjputyc.dll = 107,,,,,,,0,0",
+      "imlang.dll = 107,,,,,,,0,0",
+      "IMSCINST.EXE = 107,,,,,,,0,0",
+      "Kartika.ttf = 100,,,,,,,0,0",
+      "kbdinbe1.dll = 100,,,,,,,0,0",
+      "kbdinben.dll = 100,,,,,,,0,0",
+      "kbdinmal.dll = 100,,,,,,,0,0",
+      "miniime.tpl = 107,,,,,,,0,0",
+      "noise.chs = 1,,,,,,_x,0,0",
+      "noise.cht = 1,,,,,,_x,0,0",
+      "PADRS404.DLL = 107,,,,,,,0,0",
+      "padrs804.dll = 107,,,,,,,0,0",
+      "phon.ime = 107,,,,,,,0,0",
+      "PINTLCSA.DLL = 107,,,,,,,0,0",
+      "PINTLCSD.DIC = 107,,,,,,,0,0",
+      "PINTLCSD.DLL = 107,,,,,,,0,0",
+      "PINTLCSK.DIC = 107,,,,,,,0,0",
+      "PINTLGC.IMD = 107,,,,,,,0,0",
+      "PINTLGD.IMD = 107,,,,,,,0,0",
+      "PINTLGDX.IMD = 107,,,,,,,0,0",
+      "PINTLGI.IMD = 107,,,,,,,0,0",
+      "PINTLGIX.IMD = 107,,,,,,,0,0",
+      "PINTLGL.IMD = 107,,,,,,,0,0",
+      "PINTLGNE.CHM = 107,,,,,,,0,0",
+      "PINTLGNT.CHM = 107,,,,,,,0,0",
+      "PINTLGNT.IME = 107,,,,,,,0,0",
+      "PINTLGR.IMD = 107,,,,,,,0,0",
+      "PINTLGS.IMD = 107,,,,,,,0,0",
+      "PINTLPHR.EXE = 107,,,,,,,0,0",
+      "PMIGRATE.DLL = 107,,,,,,,0,0",
+      "quick.ime = 107,,,,,,,0,0",
+      "romanime.ime = 107,,,,,,,0,0",
+      "TINTLGNT.IME = 107,,,,,,,0,0",
+      "TINTLPHR.EXE = 107,,,,,,,0,0",
+      "TINTSETP.EXE = 107,,,,,,,0,0",
+      "TMIGRATE.DLL = 107,,,,,,,0,0",
+      "unicdime.ime = 107,,,,,,,0,0",
+      "uniime.dll = 107,,,,,,,0,0",
+      "voicepad.dll = 107,,,,,,,0,0",
+      "voicesub.dll = 107,,,,,,,0,0",
+      "Vrinda.ttf = 100,,,,,,,0,0",
+      "winar30.ime = 107,,,,,,,0,0",
+      "winime.ime = 107,,,,,,,0,0",
+      "winpy.ime = 107,,,,,,,0,0",
+      "winsp.ime = 107,,,,,,,0,0",
+      "winzm.ime = 107,,,,,,,0,0"
+    ],
+    "thai_fonts_remove": [
+      "85f874.fon",
+      "85s874.fon",
+      "ANGSA.TTF",
+      "ANGSAB.TTF",
+      "ANGSAI.TTF",
+      "ANGSAU.TTF",
+      "ANGSAUB.TTF",
+      "ANGSAUI.TTF",
+      "ANGSAUZ.TTF",
+      "ANGSAZ.TTF",
+      "BROWA.TTF",
+      "BROWAB.TTF",
+      "BROWAI.TTF",
+      "BROWAU.TTF",
+      "BROWAUB.TTF",
+      "BROWAUI.TTF",
+      "BROWAUZ.TTF",
+      "BROWAZ.TTF",
+      "CORDIA.TTF",
+      "CORDIAB.TTF",
+      "CORDIAI.TTF",
+      "CORDIAU.TTF",
+      "CORDIAUB.TTF",
+      "CORDIAUI.TTF",
+      "CORDIAUZ.TTF",
+      "CORDIAZ.TTF",
+      "MSDLG874.FON",
+      "ssee874.fon",
+      "ssef874.fon",
+      "UPCDB.TTF",
+      "UPCDBI.TTF",
+      "UPCDI.TTF",
+      "UPCDL.TTF",
+      "UPCEB.TTF",
+      "UPCEBI.TTF",
+      "UPCEI.TTF",
+      "UPCEL.TTF",
+      "UPCFB.TTF",
+      "UPCFBI.TTF",
+      "UPCFI.TTF",
+      "UPCFL.TTF",
+      "UPCIB.TTF",
+      "UPCIBI.TTF",
+      "UPCII.TTF",
+      "UPCIL.TTF",
+      "UPCJB.TTF",
+      "UPCJBI.TTF",
+      "UPCJI.TTF",
+      "UPCJL.TTF",
+      "UPCKB.TTF",
+      "UPCKBI.TTF",
+      "UPCKI.TTF",
+      "UPCKL.TTF",
+      "UPCLB.TTF",
+      "UPCLBI.TTF",
+      "UPCLI.TTF",
+      "UPCLL.TTF",
+      "vgaf874.fon",
+      "vgas874.fon"
+    ],
+    "turkish_fonts_remove": [
+      "8514fixt.fon",
+      "8514oemt.fon",
+      "8514syst.fon",
+      "app857.fon",
+      "cga40857.fon",
+      "cga80857.fon",
+      "couret.fon",
+      "courft.fon",
+      "ega40857.fon",
+      "ega80857.fon",
+      "serifet.fon",
+      "serifft.fon",
+      "smallet.fon",
+      "smallft.fon",
+      "sserifet.fon",
+      "sserifft.fon",
+      "vga857.fon",
+      "vgafixt.fon",
+      "vgasyst.fon"
+    ],
+    "uninstall_imm": [
+      "HKLM,\"Software\\Microsoft\\Windows NT\\CurrentVersion\\IMM\",LoadImm"
+    ],
+    "uninstall_indexsrv_language_chinese_simplified_reg": [
+      "HKCR,\"CLSID\\{9717fc70-c1bc-11d0-9692-00a0c908146e}\"",
+      "HKCR,\"CLSID\\{9768f960-c1bc-11d0-9692-00a0c908146e}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Simplified\""
+    ],
+    "uninstall_indexsrv_language_chinese_traditional_reg": [
+      "HKCR,\"CLSID\\{954F1760-C1BC-11D0-9692-00A0C908146E}\"",
+      "HKCR,\"CLSID\\{969927E0-C1BC-11D0-9692-00A0C908146E}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Chinese_Traditional\""
+    ],
+    "uninstall_indexsrv_language_dutch_dutch_reg": [
+      "HKCR,\"CLSID\\{66b37110-8bf2-11ce-be59-00aa0051fe20}\"",
+      "HKCR,\"CLSID\\{860d28d0-8bf4-11ce-be59-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Dutch_Dutch\""
+    ],
+    "uninstall_indexsrv_language_english_uk_reg": [
+      "HKCR,\"CLSID\\{59e097e4-8099-101b-8df3-00000b65c3b5}\"",
+      "HKCR,\"CLSID\\{d99f7670-7f1a-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_UK\""
+    ],
+    "uninstall_indexsrv_language_english_us_reg": [
+      "HKCR,\"CLSID\\{59e09780-8099-101b-8df3-00000b65c3b5}\"",
+      "HKCR,\"CLSID\\{eeed4c20-7f1b-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\English_US\""
+    ],
+    "uninstall_indexsrv_language_french_french_reg": [
+      "HKCR,\"CLSID\\{2a6eb050-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKCR,\"CLSID\\{59e09848-8099-101b-8df3-00000b65c3b5}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\French_French\""
+    ],
+    "uninstall_indexsrv_language_german_german_reg": [
+      "HKCR,\"CLSID\\{510a4910-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKCR,\"CLSID\\{9b08e210-e51b-11cd-bc7f-00aa003db18e}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\German_German\""
+    ],
+    "uninstall_indexsrv_language_italian_italian_reg": [
+      "HKCR,\"CLSID\\{6d36ce10-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKCR,\"CLSID\\{fd86b5d0-12c6-11ce-bd31-00aa004bbb1f}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Italian_Italian\""
+    ],
+    "uninstall_indexsrv_language_japanese_default_reg": [
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Japanese_Default\""
+    ],
+    "uninstall_indexsrv_language_korean_default_reg": [
+      "HKCR,\"CLSID\\{31b7c920-2880-11d0-8d51-00a0c908dbf1}\"",
+      "HKCR,\"CLSID\\{37c84fa0-d3db-11d0-8d51-00a0c908dbf1}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Korean_Default\""
+    ],
+    "uninstall_indexsrv_language_spanish_modern_reg": [
+      "HKCR,\"CLSID\\{0285b5c0-12c7-11ce-bd31-00aa004bbb1f}\"",
+      "HKCR,\"CLSID\\{b0516ff0-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Spanish_Modern\""
+    ],
+    "uninstall_indexsrv_language_swedish_default_reg": [
+      "HKCR,\"CLSID\\{01c6b350-12c7-11ce-bd31-00aa004bbb1f}\"",
+      "HKCR,\"CLSID\\{9478f640-7f1c-11ce-be57-00aa0051fe20}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Swedish_Default\""
+    ],
+    "uninstall_indexsrv_language_thai_default_reg": [
+      "HKCR,\"CLSID\\{cca22cf4-59fe-11d1-bbff-00c04fb97fda}\"",
+      "HKCR,\"CLSID\\{cedc01c7-59fe-11d1-bbff-00c04fb97fda}\"",
+      "HKLM,\"system\\currentcontrolset\\control\\ContentIndex\\language\\Thai_Default\""
+    ],
+    "uninstall_surrogate": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\",SURROGATE"
+    ],
+    "westerneurope_fonts_remove": [
+      "vga860.fon",
+      "vga863.fon",
+      "vga865.fon"
+    ]
+  },
+  "added": {
+    "00000401": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000402": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000403": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000405": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000406": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000407": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000408": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000409": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040d": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040e": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000040f": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000410": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000413": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000414": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000415": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000416": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000417": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.0417",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000418": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000419": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041d": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041e": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000041f": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000420": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000421": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000422": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000423": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000424": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000425": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000426": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000427": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000429": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000042a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000042b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000042c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000042d": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000042f": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000432": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000434": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000435": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000436": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000437": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000438": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000439": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000043a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000043b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000043e": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000043f": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000440": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000441": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000443": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000444": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000445": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000446": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000447": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000449": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000044a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000044b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000044c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000044e": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000044f": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000450": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000452": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000456": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000457": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000045a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000461": [
+      "AddReg = NLS.Registry.Indic,NLS.Registry.OEMCP437",
+      "AddReg = NLS.Setlang.0461",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000462": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.0462",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000463": [
+      "AddReg = NLS.Registry.Arabic,NLS.Registry.OEMCP720",
+      "AddReg = NLS.Setlang.0463,Font.CP1256.Substitutes",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000464": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP437",
+      "AddReg = NLS.Setlang.0464",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000465": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000046b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000046c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000046e": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.046e",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000047a": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.047a",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000047c": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.047c",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000481": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000801": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000807": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000809": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000080a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000080c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000810": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000813": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000814": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000816": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000081a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000081d": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000082c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000083b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000083c": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP850",
+      "AddReg = NLS.Setlang.083c",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000083e": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000843": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000085d": [
+      "AddReg = NLS.Registry.Western,NLS.Registry.OEMCP437",
+      "AddReg = NLS.Setlang.085d",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000086b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c01": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c07": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c09": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c0a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c0c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c1a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c3b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00000c6b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001001": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001007": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001009": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000100a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000100c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000101a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000103b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001401": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001407": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001409": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000140a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000140c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000141a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000143b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001801": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001809": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000180a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000180c": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000181a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000183b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001c01": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001c09": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001c0a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001c1a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00001c3b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002001": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002009": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000200a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000201a": [
+      "AddReg = NLS.Registry.Cyrillic,NLS.Registry.OEMCP855",
+      "AddReg = NLS.Setlang.201a,Font.NonCP1252.Substitutes",
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000203b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002401": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002409": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000240a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000243b": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002801": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002809": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000280a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002c01": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002c09": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00002c0a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003001": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003009": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000300a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003401": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003409": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000340a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003801": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000380a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003c01": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00003c0a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00004001": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000400a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000440a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000480a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "00004c0a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "0000500a": [
+      "DelReg = FileSystem.Registry.FE"
+    ],
+    "destinationdirs": [
+      "LGFiles.Install.Baltic =20",
+      "LGFiles.Install.CentralEurope =20",
+      "LGFiles.Install.Cyrillic =20",
+      "LGFiles.WesternEurope =20"
+    ],
+    "greek_fonts": [
+      "app869.fon,,,65536"
+    ],
+    "kbd.lgfiles.cyrillic": [
+      "kbdbhc.dll"
+    ],
+    "kbd.lgfiles.indian": [
+      "kbdnepr.dll"
+    ],
+    "kbd.lgfiles.install.arabic": [
+      "kbdpash.dll"
+    ],
+    "kbd.lgfiles.westerneurope": [
+      "kbdbe.dll",
+      "kbdbene.dll",
+      "kbdbr.dll",
+      "kbdca.dll",
+      "kbdcan.dll",
+      "kbdda.dll",
+      "kbddv.dll",
+      "kbdes.dll",
+      "kbdfc.dll",
+      "kbdfi.dll",
+      "kbdfo.dll",
+      "kbdfr.dll",
+      "kbdgae.dll",
+      "kbdgr.dll",
+      "kbdgr1.dll",
+      "kbdic.dll",
+      "kbdir.dll",
+      "kbdit.dll",
+      "kbdit142.dll",
+      "kbdla.dll",
+      "kbdne.dll",
+      "kbdno.dll",
+      "kbdpo.dll",
+      "kbdsf.dll",
+      "kbdsg.dll",
+      "kbdsp.dll",
+      "kbdsw.dll",
+      "kbduk.dll",
+      "kbdusl.dll",
+      "kbdusr.dll",
+      "kbdusx.dll"
+    ],
+    "kbd.lgreg.install.arabic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000463\",\"Layout Display Name\",,\"@%SystemRoot%\\system32\\xpsp3res.dll,-304\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000463\",\"Layout File\",,\"KBDPASH.DLL\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000463\",\"Layout Text\",,%KLT_152%"
+    ],
+    "kbd.lgreg.install.cyrillic": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000201a\",\"Layout Display Name\",,\"@%SystemRoot%\\system32\\xpsp3res.dll,-301\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000201a\",\"Layout File\",,\"KBDBHC.DLL\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000201a\",\"Layout Text\",,%KLT_148%"
+    ],
+    "kbd.lgreg.install.indian": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000461\",\"Layout Display Name\",,\"@%SystemRoot%\\system32\\xpsp3res.dll,-305\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000461\",\"Layout File\",,\"KBDNEPR.DLL\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\00000461\",\"Layout Text\",,%KLT_151%"
+    ],
+    "kbd.lgreg.install.westerneurope": [
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000046e\",\"Layout Display Name\",,\"@%SystemRoot%\\system32\\xpsp3res.dll,-303\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000046e\",\"Layout File\",,\"KBDSF.DLL\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000046e\",\"Layout Text\",,%KLT_150%",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000085d\",\"Layout Display Name\",,\"@%SystemRoot%\\system32\\xpsp3res.dll,-302\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000085d\",\"Layout File\",,\"KBDIULTN.DLL\"",
+      "HKLM,\"System\\CurrentControlSet\\Control\\Keyboard Layouts\\0000085d\",\"Layout Text\",,%KLT_149%"
+    ],
+    "locale_list_1": [
+      "0x00000417",
+      "0x00000462",
+      "0x00000464",
+      "0x0000046e",
+      "0x0000047a",
+      "0x0000047c",
+      "0x0000083c",
+      "0x0000085d"
+    ],
+    "locale_list_13": [
+      "0x00000463"
+    ],
+    "locale_list_15": [
+      "0x00000461"
+    ],
+    "locale_list_5": [
+      "0x0000201a"
+    ],
+    "locales": [
+      "00000417 = %Romansh% ,850 ,1,,0417:00000807",
+      "00000461 = %Nepali_Nepal% ,437 ,15,,0461:00000461",
+      "00000462 = %Frisian% ,850 ,1,,0462:00020409",
+      "00000463 = %Pashto% ,720 ,13,,0463:00000463",
+      "00000464 = %Filipino% ,437 ,1,,0464:00000409",
+      "0000046e = %Luxembourgish% ,850 ,1,,046e:0000046e",
+      "0000047a = %Mapudungun% ,850 ,1,,047a:0000080a",
+      "0000047c = %Mohawk% ,850 ,1,,047c:00000409",
+      "0000083c = %Irish% ,850 ,1,,083c:00001809",
+      "0000085d = %Inuktitut_Latin% ,437 ,1,,085d:0000085d",
+      "0000201a = %Bosnian_Cyrillic% ,855 ,5,,201a:0000201a,0409:00000409"
+    ],
+    "nls.cpfiles.10000": [
+      "c_10000.nls"
+    ],
+    "nls.cpfiles.10079": [
+      "c_10079.nls"
+    ],
+    "nls.cpfiles.1026": [
+      "c_1026.nls"
+    ],
+    "nls.cpfiles.1251": [
+      "c_1251.nls"
+    ],
+    "nls.cpfiles.1252": [
+      "c_1252.nls"
+    ],
+    "nls.cpfiles.1253": [
+      "c_1253.nls"
+    ],
+    "nls.cpfiles.1254": [
+      "c_1254.nls"
+    ],
+    "nls.cpfiles.1255": [
+      "c_1255.nls"
+    ],
+    "nls.cpfiles.1256": [
+      "c_1256.nls"
+    ],
+    "nls.cpfiles.1257": [
+      "c_1257.nls"
+    ],
+    "nls.cpfiles.1258": [
+      "c_1258.nls"
+    ],
+    "nls.cpfiles.20261": [
+      "c_20261.nls"
+    ],
+    "nls.cpfiles.21866": [
+      "c_21866.nls"
+    ],
+    "nls.cpfiles.28591": [
+      "c_28591.nls"
+    ],
+    "nls.cpfiles.28592": [
+      "c_28592.nls"
+    ],
+    "nls.cpfiles.28593": [
+      "c_28593.nls"
+    ],
+    "nls.cpfiles.28598": [
+      "c_28598.nls"
+    ],
+    "nls.cpfiles.37": [
+      "c_037.nls"
+    ],
+    "nls.cpfiles.38598": [
+      "c_28598.nls"
+    ],
+    "nls.cpfiles.437": [
+      "c_437.nls"
+    ],
+    "nls.cpfiles.500": [
+      "c_500.nls"
+    ],
+    "nls.cpfiles.775": [
+      "c_775.nls"
+    ],
+    "nls.cpfiles.850": [
+      "c_850.nls"
+    ],
+    "nls.cpfiles.860": [
+      "c_860.nls"
+    ],
+    "nls.cpfiles.861": [
+      "c_861.nls"
+    ],
+    "nls.cpfiles.863": [
+      "c_863.nls"
+    ],
+    "nls.cpfiles.865": [
+      "c_865.nls"
+    ],
+    "nls.cpfiles.874": [
+      "c_874.nls"
+    ],
+    "nls.cpfiles.932": [
+      "c_932.nls"
+    ],
+    "nls.cpfiles.936": [
+      "c_936.nls"
+    ],
+    "nls.cpfiles.949": [
+      "c_949.nls"
+    ],
+    "nls.cpfiles.950": [
+      "c_950.nls"
+    ],
+    "nls.lgfiles.install.baltic": [
+      "c_10000.nls",
+      "c_1257.nls",
+      "c_775.nls",
+      "c_850.nls",
+      "c_865.nls"
+    ],
+    "nls.lgfiles.install.centraleurope": [
+      "c_10000.nls",
+      "c_1250.nls",
+      "C_28592.NLS",
+      "c_437.nls",
+      "c_850.nls"
+    ],
+    "nls.lgfiles.install.greek": [
+      "c_1253.nls"
+    ],
+    "nls.lgfiles.install.turkish": [
+      "c_1026.nls",
+      "c_20905.nls"
+    ],
+    "nls.lgfiles.install.westerneurope": [
+      "c_037.nls",
+      "c_10000.nls",
+      "c_10079.nls",
+      "c_1252.nls",
+      "C_28591.NLS",
+      "c_437.nls",
+      "c_500.nls",
+      "c_850.nls",
+      "c_860.nls",
+      "c_861.nls",
+      "c_863.nls",
+      "c_865.nls"
+    ],
+    "nls.lgreg.install.arabic": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000463,,d"
+    ],
+    "nls.lgreg.install.cyrillic": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000201a,,5"
+    ],
+    "nls.lgreg.install.indian": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000461,,f"
+    ],
+    "nls.lgreg.install.westerneurope": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000417,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000462,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,00000464,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000046e,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000047a,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000047c,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000083c,,1",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Locale,0000085d,,1"
+    ],
+    "nls.registry.chs": [
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"Microsoft Sans Serif\",0x00010008,\"SimSun.TTC,SimSun-Pua\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",\"SimSun\",0x00010008,\"SimSun.TTC,SimSun-Pua\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink\",Tahoma,0x00010008,\"SimSun.TTC,SimSun-Pua\""
+    ],
+    "nls.setlang.0417": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,0417,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,0417"
+    ],
+    "nls.setlang.0461": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,0461,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,0409"
+    ],
+    "nls.setlang.0462": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,0462,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,0462"
+    ],
+    "nls.setlang.0463": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,0463,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,0463"
+    ],
+    "nls.setlang.0464": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,0464,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,0464"
+    ],
+    "nls.setlang.046e": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,046e,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,046e"
+    ],
+    "nls.setlang.047a": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,047a,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,047a"
+    ],
+    "nls.setlang.047c": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,047c,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,047c"
+    ],
+    "nls.setlang.083c": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,083c,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,083c"
+    ],
+    "nls.setlang.085d": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,085d,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,085d"
+    ],
+    "nls.setlang.201a": [
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,201a,,l_intl.nls",
+      "HKLM,System\\CurrentControlSet\\Control\\NLS\\Language,Default,,201a"
+    ],
+    "sourcedisksfiles": [
+      "chajei.ime = 7,,,,,,,0,0",
+      "chtmbx.dll = 7,,,,,,,0,0",
+      "chtskdic.dll = 7,,,,,,,0,0",
+      "chtskf.dll = 7,,,,,,,0,0",
+      "cintime.dll = 7,,,,,,,0,0",
+      "cintlgnt.ime = 7,,,,,,,0,0",
+      "cintsetp.exe = 7,,,,,,,0,0",
+      "cplexe.exe = 7,,,,,,,0,0",
+      "dayi.ime = 7,,,,,,,0,0",
+      "imekr61.ime = 7,,,,,,,0,0",
+      "imekrcic.dll = 7,,,,,,,0,0",
+      "imekrmbx.dll = 7,,,,,,,0,0",
+      "imjp81.ime = 7,,,,,,,0,0",
+      "imjp81k.dll = 7,,,,,,,0,0",
+      "imjpcd.dic = 7,,,,,,,0,0",
+      "imjpcic.dll = 7,,,,,,,0,0",
+      "imjpcus.dll = 7,,,,,,,0,0",
+      "imjpdct.dll = 7,,,,,,,0,0",
+      "imjpdct.exe = 7,,,,,,,0,0",
+      "imjpdsvr.exe = 7,,,,,,,0,0",
+      "imjpinst.exe = 7,,,,,,,0,0",
+      "imjpinst.ini = 7,,,,,,,0,0",
+      "imjpmig.exe = 7,,,,,,,0,0",
+      "imjprw.exe = 7,,,,,,,0,0",
+      "imjputy.exe = 7,,,,,,,0,0",
+      "imjputyc.dll = 7,,,,,,,0,0",
+      "imlang.dll = 7,,,,,,,0,0",
+      "imscinst.exe = 7,,,,,,,0,0",
+      "kartika.ttf = 1,,,,,,,0,0",
+      "kbdinbe1.dll = 1,,,,,,,0,0",
+      "kbdinben.dll = 1,,,,,,,0,0",
+      "kbdinmal.dll = 1,,,,,,,0,0",
+      "kbdnepr.dll = 1,,,,,,,0,0",
+      "kbdpash.dll = 1,,,,,,,0,0",
+      "miniime.tpl = 7,,,,,,,0,0",
+      "noise.chs = 1,,,,,,,0,0",
+      "noise.cht = 1,,,,,,,0,0",
+      "padrs404.dll = 7,,,,,,,0,0",
+      "padrs804.dll = 7,,,,,,,0,0",
+      "phon.ime = 7,,,,,,,0,0",
+      "pintlcsa.dll = 7,,,,,,,0,0",
+      "pintlcsd.dic = 7,,,,,,,0,0",
+      "pintlcsd.dll = 7,,,,,,,0,0",
+      "pintlcsk.dic = 7,,,,,,,0,0",
+      "pintlgc.imd = 7,,,,,,,0,0",
+      "pintlgd.imd = 7,,,,,,,0,0",
+      "pintlgdx.imd = 7,,,,,,,0,0",
+      "pintlgi.imd = 7,,,,,,,0,0",
+      "pintlgix.imd = 7,,,,,,,0,0",
+      "pintlgl.imd = 7,,,,,,,0,0",
+      "pintlgne.chm = 7,,,,,,,0,0",
+      "pintlgnt.chm = 7,,,,,,,0,0",
+      "pintlgnt.ime = 7,,,,,,,0,0",
+      "pintlgr.imd = 7,,,,,,,0,0",
+      "pintlgs.imd = 7,,,,,,,0,0",
+      "pintlphr.exe = 7,,,,,,,0,0",
+      "pmigrate.dll = 7,,,,,,,0,0",
+      "quick.ime = 7,,,,,,,0,0",
+      "romanime.ime = 7,,,,,,,0,0",
+      "tintlgnt.ime = 7,,,,,,,0,0",
+      "tintlphr.exe = 7,,,,,,,0,0",
+      "tintsetp.exe = 7,,,,,,,0,0",
+      "tmigrate.dll = 7,,,,,,,0,0",
+      "unicdime.ime = 7,,,,,,,0,0",
+      "uniime.dll = 7,,,,,,,0,0",
+      "voicepad.dll = 7,,,,,,,0,0",
+      "voicesub.dll = 7,,,,,,,0,0",
+      "vrinda.ttf = 1,,,,,,,0,0",
+      "winar30.ime = 7,,,,,,,0,0",
+      "winime.ime = 7,,,,,,,0,0",
+      "winpy.ime = 7,,,,,,,0,0",
+      "winsp.ime = 7,,,,,,,0,0",
+      "winzm.ime = 7,,,,,,,0,0",
+      "wst_fren.fon = 1,,,,,,,0,0",
+      "wst_germ.fon = 1,,,,,,,0,0",
+      "wst_ital.fon = 1,,,,,,,0,0",
+      "wst_span.fon = 1,,,,,,,0,0",
+      "wst_swed.fon = 1,,,,,,,0,0"
+    ],
+    "strings": [
+      "Bosnian_Cyrillic = \"Bosnian (Cyrillic, Bosnia and Herzegovina)\"",
+      "CP20949 = \"20949 (Korean Wansung)\"",
+      "Filipino = \"Filipino\"",
+      "Frisian = \"Frisian\"",
+      "Inuktitut_Latin = \"Inuktitut (Latin)\"",
+      "Irish = \"Irish\"",
+      "KLT_148 = \"Bosnian Cyrillic\"",
+      "KLT_149 = \"Inuktitut Latin\"",
+      "KLT_150 = \"Luxembourgish\"",
+      "KLT_151 = \"Nepali\"",
+      "KLT_152 = \"Pashto\"",
+      "Luxembourgish = \"Luxembourgish\"",
+      "Mapudungun = \"Mapudungun\"",
+      "Mohawk = \"Mohawk\"",
+      "Nepali_Nepal = \"Nepali (Nepal)\"",
+      "Pashto = \"Pashto\"",
+      "Romansh = \"Romansh\"",
+      "wst_czec = \"WST_Czec (All res)\"",
+      "wst_engl = \"WST_Engl (All res)\"",
+      "wst_fren = \"WST_Fren (All res)\"",
+      "wst_germ = \"WST_Germ (All res)\"",
+      "wst_ital = \"WST_Ital (All res)\"",
+      "wst_span = \"WST_Span (All res)\"",
+      "wst_swed = \"WST_Swed (All res)\""
+    ],
+    "unused1": [
+      "AddReg = NLS.LGReg.Install.Baltic,KBD.LGReg.Install.Baltic,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.CentralEurope,KBD.LGReg.Install.CentralEurope,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.Cyrillic,KBD.LGReg.Install.Cyrillic,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.Greek,KBD.LGReg.Install.Greek,Font.NonCP1252.Substitutes",
+      "AddReg = NLS.LGReg.Install.WesternEurope,KBD.LGReg.Install.WesternEurope",
+      "CopyFiles = NLS.LGFiles.Install.Baltic,KBD.LGFiles.Baltic,Baltic_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.CentralEurope,KBD.LGFiles.CentralEurope,CentralEurope_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Cyrillic,KBD.LGFiles.Cyrillic,Cyrillic_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Greek,KBD.LGFiles.Greek,Greek_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.WesternEurope,KBD.LGFiles.WesternEurope,WesternEurope_Fonts"
+    ],
+    "unused2": [
+      "AddReg = NLS.LGReg.Install.Arabic,LPK.LGReg.Install.Arabic,Fonts.LGReg.Install.Arabic,KBD.LGReg.Install.Arabic",
+      "AddReg = NLS.LGReg.Install.Armenian,KBD.LGReg.Install.Armenian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Georgian,KBD.LGReg.Install.Georgian,Georgian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Hebrew,LPK.LGReg.Install.Hebrew,Fonts.LGReg.Install.Hebrew,KBD.LGReg.Install.Hebrew",
+      "AddReg = NLS.LGReg.Install.Indian,KBD.LGReg.Install.Indian,LPK.LGReg.Install.Indian,Indian.Fonts.Reg",
+      "AddReg = NLS.LGReg.Install.Turkish,KBD.LGReg.Install.Turkish,Font.NonCP1252.Substitutes",
+      "CopyFiles = KBD.LGFiles.Armenian,Georgian_Fonts",
+      "CopyFiles = KBD.LGFiles.Georgian,Georgian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Arabic,KBD.LGFiles.Install.Arabic,Arabic_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Hebrew,KBD.LGFiles.Install.Hebrew,Hebrew_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Indian,KBD.LGFiles.Indian,Indian_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.Turkish,KBD.LGFiles.Turkish,Turkish_Fonts"
+    ],
+    "unused3": [
+      "AddReg = NLS.LGReg.Install.CHS,IME.LGReg.Install.CHS,Console.LGReg.Install.CHS",
+      "AddReg = NLS.LGReg.Install.CHT,IME.LGReg.Install.CHT,Console.LGReg.Install.CHT",
+      "AddReg = NLS.LGReg.Install.Japanese,IME.LGReg.Install.Japanese,Console.LGReg.Install.Japanese",
+      "AddReg = NLS.LGReg.Install.Korean,IME.LGReg.Install.Korean,Console.LGReg.Install.Korean",
+      "AddReg = NLS.LGReg.Install.Thai,LPK.LGReg.Install.Thai,Fonts.LGReg.Install.Thai,KBD.LGReg.Install.Thai",
+      "AddReg = NLS.LGReg.Install.Vietnamese,KBD.LGReg.Install.Vietnamese,LPK.LGReg.Install.Vietnamese",
+      "CopyFiles = KBD.LGFiles.Vietnamese,Vietnamese_Fonts",
+      "CopyFiles = NLS.LGFiles.Install.CHS,IME.LGFiles.Install.CHS,CHS_IME_HELP,CHS_Fonts,FE_CONIME,EA_IME_SHARED,CHS_PYIME_SYSTEM,CHS_PYIME,CHS_PYIME_HELP,CHS_PYIME_APPLETS,CHS_PYIME_SHARED_RS",
+      "CopyFiles = NLS.LGFiles.Install.CHT,IME.LGFiles.Install.CHT,CHT_Fonts,FE_CONIME,EA_IME_SHARED,CHT_PHIME_SYSTEM,CHT_PHIME,CHT_PHIME_APPLETS,CHT_PHIME_SHARED_RS,CHT_CJIME_SYSTEM,CHT_CJIME",
+      "CopyFiles = NLS.LGFiles.Install.Japanese,JPN_Fonts,FE_CONIME,JPN_IME,JPN_IME_HELP,JPN_IME_DICTS,JPN_IME_WOW64_DICTS,JPN_IME_APPLETS,JPN_IME_SYSTEM_INSTALL,EA_IME_SHARED,JPN_IME_SHARED_RC",
+      "CopyFiles = NLS.LGFiles.Install.Korean,KOR_Fonts,FE_CONIME,KOR_IME,KOR_IME_HELP,KOR_IME_DICTS,KOR_IME_APPLET,KOR_IME_SYSTEM_INSTALL,EA_IME_SHARED,KOR_IME_SHARED_RC",
+      "CopyFiles = NLS.LGFiles.Install.Thai,KBD.LGFiles.Install.Thai,Thai_Fonts",
+      "DelFiles = Fonts.Files.Legacy.CHS",
+      "DelFiles = Fonts.Files.Legacy.CHT",
+      "DelFiles = Fonts.Files.Legacy.JPN",
+      "DelFiles = Fonts.Files.Legacy.KOR",
+      "DelReg = Fonts.Reg.Legacy.CHS",
+      "DelReg = Fonts.Reg.Legacy.CHT",
+      "DelReg = Fonts.Reg.Legacy.JPN",
+      "DelReg = Fonts.Reg.Legacy.KOR"
+    ]
+  }
+}

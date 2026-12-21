@@ -1,0 +1,9 @@
+[FILENAMES]
+Exe=	Backup\osk.exe
+SaveAs=	NewFiles\osk.exe
+
+[COMMANDS]
+-addoverwrite eXPerience2K\osk\APP_OSK.ico, ICONGROUP,app_osk,
+-addoverwrite eXPerience2K\osk\I_WINLOGO.ico, ICONGROUP,I_WINLOGO,
+-addoverwrite eXPerience2K\osk\WINLOGODN.ico, ICONGROUP,WINLOGODN,
+-addoverwrite eXPerience2K\osk\WINLOGOUP.ico, ICONGROUP,WINLOGOUP,

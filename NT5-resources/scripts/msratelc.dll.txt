@@ -1,0 +1,6 @@
+[FILENAMES]
+Exe=      Backup\msratelc.dll
+SaveAs=   NewFiles\msratelc.dll
+
+[COMMANDS]
+-addoverwrite eXPerience2K\msratelc\107.ico,  ICONGROUP, 107, 

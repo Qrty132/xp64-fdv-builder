@@ -1,0 +1,15 @@
+[FILENAMES]
+Exe=      Backup\syssetup.dll
+SaveAs=   NewFiles\syssetup.dll
+
+[COMMANDS]
+-addoverwrite eXPerience2K\syssetup\81.ico,  ICONGROUP, 81, 
+-addoverwrite eXPerience2K\syssetup\84.ico,  ICONGROUP, 84, 
+-addoverwrite eXPerience2K\syssetup\90.ico,  ICONGROUP, 90, 
+-addoverwrite eXPerience2K\syssetup\101.ico,  ICONGROUP, 101, 
+-addoverwrite eXPerience2K\syssetup\102.ico,  ICONGROUP, 102, 
+-addoverwrite eXPerience2K\syssetup\126.ico,  ICONGROUP, 126, 
+-addoverwrite eXPerience2K\syssetup\91.ico,  ICONGROUP, 91, 
+-addoverwrite eXPerience2K\syssetup\113.bmp, BITMAP, 113, 
+-addoverwrite eXPerience2K\syssetup\124.bmp, BITMAP, 124, 
+-addoverwrite eXPerience2K\syssetup\125.bmp, BITMAP, 125, 

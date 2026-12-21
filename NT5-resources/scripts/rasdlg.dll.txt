@@ -1,0 +1,10 @@
+[FILENAMES]
+Exe=	Backup\rasdlg.dll
+SaveAs=	NewFiles\rasdlg.dll
+
+[COMMANDS]
+
+-addoverwrite "eXPerience2K\rasdlg\563.ICO", ICONGROUP, 562,
+-addoverwrite "eXPerience2K\rasdlg\563.ICO", ICONGROUP, 563,
+-addoverwrite "eXPerience2K\rasdlg\1678.bmp", BITMAP, 1678,
+

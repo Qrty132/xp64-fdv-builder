@@ -1,0 +1,26 @@
+{
+  "file": "STI.INF",
+  "removed": {
+    "wiafs.addreg": [
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.gif,FormatGUID,,{B96B3CB0-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.gif,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.html,FormatGUID,,{c99a4e62-99de-4a94-acca-71956ac2977d}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.html,Generic,,text",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.jpeg,FormatGUID,,{B96B3CAE-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.jpeg,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.jpg,FormatGUID,,{B96B3CAE-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.jpg,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.mp3,FormatGUID,,{0FBC71FB-43BF-49F2-9190-E6FECFF37E54}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.mp3,Generic,,audio",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.pic,FormatGUID,,{A6BC85D8-6B3E-40EE-A95C-25D482E41ADC}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.pic,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.png,FormatGUID,,{B96B3CAF-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.png,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.tif,FormatGUID,,{B96B3CB1-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.tif,Generic,,image",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.tiff,FormatGUID,,{B96B3CB1-0728-11D3-9D7B-0000F81EF32E}",
+      "HKCR,CLSID\\{D2923B86-15F1-46FF-A19A-DE825F919576}\\SupportedExtension\\.tiff,Generic,,image"
+    ]
+  },
+  "added": {}
+}

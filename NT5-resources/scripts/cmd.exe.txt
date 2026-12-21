@@ -1,0 +1,6 @@
+[FILENAMES]
+Exe=      Backup\cmd.exe
+SaveAs=   NewFiles\cmd.exe
+
+[COMMANDS]
+-addoverwrite eXPerience2K\cmd\IDI_APPICON.ico,  ICONGROUP,idi_appicon,

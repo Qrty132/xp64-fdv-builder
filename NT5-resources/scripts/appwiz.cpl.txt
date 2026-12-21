@@ -1,0 +1,11 @@
+[FILENAMES]
+Exe=      Backup\appwiz.cpl
+SaveAs=   NewFiles\appwiz.cpl
+
+[COMMANDS]
+-addoverwrite eXPerience2K\appwiz\1500.ico,  ICONGROUP,1500,
+-addoverwrite eXPerience2K\appwiz\1500.ico,  ICONGROUP,1504,
+-addoverwrite eXPerience2K\appwiz\101.bmp,  BITMAP,101,
+-addoverwrite eXPerience2K\appwiz\102.bmp,  BITMAP,102,
+-addoverwrite eXPerience2K\appwiz\103.bmp,  BITMAP,103,
+-addoverwrite eXPerience2K\appwiz\104.bmp,  BITMAP,104,

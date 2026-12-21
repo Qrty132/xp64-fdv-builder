@@ -1,0 +1,65 @@
+{
+  "file": "WSH.INF",
+  "removed": {
+    "defaultinstall": [
+      "DelReg = DelReg.WSH"
+    ],
+    "delreg.wsh": [
+      "HKLM, \"Software\\Microsoft\\Windows\\CurrentVersion\\Setup\\OC Manager\\Subcomponents\",\"wsh_core\""
+    ],
+    "version": [
+      "DriverVer=07/01/2001,5.1.2600.0"
+    ]
+  },
+  "added": {
+    "addreg.wsh": [
+      "HKLM,\"Software\\Microsoft\\Active Setup\\Installed Components\\%CLSID_VBSCRIPT%\",\"ComponentID\",,\"MSVBScript\"",
+      "HKLM,\"Software\\Microsoft\\Active Setup\\Installed Components\\%CLSID_VBSCRIPT%\",\"IsInstalled\",0x00010001,1,0,0,0",
+      "HKLM,\"Software\\Microsoft\\Active Setup\\Installed Components\\%CLSID_VBSCRIPT%\",\"Locale\",,\"*\"",
+      "HKLM,\"Software\\Microsoft\\Active Setup\\Installed Components\\%CLSID_VBSCRIPT%\",\"Version\",,\"5,6,0,5901\"",
+      "HKLM,\"Software\\Microsoft\\Active Setup\\Installed Components\\%CLSID_VBSCRIPT%\",,,\"%ASETUP_VBSCRIPT_DESC%\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\",,0x00000012",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Locations\",\"CScript\",0x00020002,\"%SystemRoot%\\System32\\cscript.exe\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Locations\",\"WScript\",0x00020002,\"%SystemRoot%\\System32\\wscript.exe\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\",,0x00000012",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.JS\",\"\",0x00000002,\"%SCRIPT_EXT_JS%\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.JS\",\"DefaultIcon\",0x00000002,\"%SystemRoot%\\System32\\wscript.exe,3\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.JS\",\"EngineID\",0x00000002,\"JavaScript\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.JS\",\"ScriptID\",0x00000002,\"JSFile\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.VBS\",\"\",0x00000002,\"%SCRIPT_EXT_VBS%\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.VBS\",\"DefaultIcon\",0x00000002,\"%SystemRoot%\\System32\\wscript.exe,2\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.VBS\",\"EngineID\",0x00000002,\"VBScript\"",
+      "HKLM,\"SOFTWARE\\Microsoft\\Windows Scripting Host\\Script Extensions\\.VBS\",\"ScriptID\",0x00000002,\"VBSFile\""
+    ],
+    "copyfiles.wsh": [
+      "cscript.exe",
+      "msscript.ocx",
+      "scrobj.dll",
+      "scrrun.dll",
+      "wscript.exe",
+      "wshcon.dll",
+      "wshext.dll",
+      "wshom.ocx"
+    ],
+    "defaultinstall": [
+      "CopyFiles = CopyFiles.WSH",
+      "RegisterDlls = FileReg.WSH"
+    ],
+    "destinationdirs": [
+      "CopyFiles.WSH = 11"
+    ],
+    "filereg.wsh": [
+      "11,,msscript.ocx,1",
+      "11,,scrobj.dll,1",
+      "11,,scrrun.dll,1",
+      "11,,wshcon.dll,1",
+      "11,,wshext.dll,1",
+      "11,,wshom.ocx,1"
+    ],
+    "strings": [
+      "CLSID_VBSCRIPT = \"{4f645220-306d-11d2-995d-00c04f98bbc9}\"",
+      "SCRIPT_EXT_JS = \"JavaScript Script File\"",
+      "SCRIPT_EXT_VBS = \"VBScript Script File\""
+    ]
+  }
+}

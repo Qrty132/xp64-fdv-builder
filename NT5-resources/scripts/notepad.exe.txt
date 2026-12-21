@@ -1,0 +1,6 @@
+[FILENAMES]
+Exe=      Backup\notepad.exe
+SaveAs=   NewFiles\notepad.exe
+
+[COMMANDS]
+-addoverwrite eXPerience2K\notepad\2.ico,  ICONGROUP, 2,

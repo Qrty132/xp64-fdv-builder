@@ -1,0 +1,19 @@
+[FILENAMES]
+Exe=      Backup\shdocvw.dll
+SaveAs=   NewFiles\shdocvw.dll
+
+[COMMANDS]
+
+
+
+-addoverwrite eXPerience2K\shdocvw\105.ico,  ICONGROUP, 105, 
+-addoverwrite eXPerience2K\shdocvw\110.ico,  ICONGROUP, 110, 
+-addoverwrite eXPerience2K\shdocvw\111.ico,  ICONGROUP, 111, 
+-addoverwrite eXPerience2K\shdocvw\116.ico,  ICONGROUP, 116, 
+-addoverwrite eXPerience2K\shdocvw\204.ico,  ICONGROUP, 204, 
+-addoverwrite eXPerience2K\shdocvw\20786.ico,  ICONGROUP, 20786, 
+
+-addoverwrite eXPerience2K\shdocvw\4032.bmp,  BITMAP, 4032, 
+-addoverwrite eXPerience2K\shdocvw\4033.bmp,  BITMAP, 4033, 
+-addoverwrite eXPerience2K\shdocvw\4038.bmp,  BITMAP, 4038, 
+-addoverwrite eXPerience2K\shdocvw\4039.bmp,  BITMAP, 4039, 
