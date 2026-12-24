@@ -36,3 +36,7 @@ GUIRUNONCE/*
 # !drivers/README.md
 # NT5-resources/*
 # !NT5-resources/README.md
+
+# XPModernNetwork payloads (keep README.md)
+XPModernNetwork/*
+!XPModernNetwork/README.md

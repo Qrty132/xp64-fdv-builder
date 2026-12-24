@@ -1653,6 +1653,20 @@ def _build_post_sp2_5eraph(args) -> int:
             nt5_dir = root / nt5_dir
         nt5_mod.apply_nt5_resources(build_dir, nt5_dir)
 
+    if getattr(args, "xp_modern_network", None):
+        xpmn_spec = importlib.util.spec_from_file_location("xp_modern_network", root / "stages" / "xp_modern_network.py")
+        xpmn_mod = importlib.util.module_from_spec(xpmn_spec)
+        xpmn_spec.loader.exec_module(xpmn_mod)
+        xpmn_dir = Path(args.xp_modern_network)
+        if not xpmn_dir.is_absolute():
+            xpmn_dir = root / xpmn_dir
+        xpmn_mod.apply_xp_modern_network(
+            build_dir,
+            xpmn_dir,
+            wolfssl_ref=args.wolfssl_ref,
+            no_update=args.xpmn_no_update,
+        )
+
     subprocess.run(
         [
             "mkisofs", "-b", "boot.img", "-no-emul-boot",
@@ -1682,6 +1696,9 @@ if __name__ == "__main__":
     ap.add_argument("--harden", action="store_true", help="Apply MMC-safe, Spooler-safe OS hardening before mkisofs")
     ap.add_argument("--allow-lan-print", action="store_true", help="With --harden: keep LanmanServer/Browser/LmHosts, SMB 445, and Firewall exceptions enabled")
     ap.add_argument("--nt5-resources", nargs="?", const="NT5-resources", default=None, help="Final stage: permanently patch PE resources & Windows NT Workstation branding from NT5-resources/ before mkisofs")
+    ap.add_argument("--xp-modern-network", nargs="?", const="XPModernNetwork", default=None, help="Auto-clone/compile r57zone/XPModernNetwork (TLS 1.3 schannel.dll x64+x86 + CreateLocalCertificate.exe) before mkisofs")
+    ap.add_argument("--wolfssl-ref", default="v5.9.4-stable", help="With --xp-modern-network: wolfSSL git tag/branch/commit (default: v5.9.4-stable)")
+    ap.add_argument("--xpmn-no-update", action="store_true", help="With --xp-modern-network: reuse existing cached clones without git fetch/pull")
     ap.add_argument("--out", default="xp_x64_post_sp2_fdv_test.iso", help="Output ISO path for --post-sp2")
     ap.add_argument("--clean", action="store_true", help="Remove staging dirs, caches, backups, and older xp_x64_*.iso files after build")
     ap.add_argument("--clean-only", action="store_true", help="Clean workspace without building (keeps --out ISO or newest xp_x64_*.iso)")
