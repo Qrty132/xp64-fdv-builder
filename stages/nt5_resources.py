@@ -2124,7 +2124,7 @@ def patch_txtsetup_branding(build_dir: Path) -> int:
 
 
 def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
-    """Stage NT5/Windows 2000 WAVs into AMD64/Media and wire Win2000 AppEvents in HIVEDEF.INF."""
+    """Stage NT5/Windows 2000 WAVs into AMD64/Media, purge XP default WAVs, and wire Win2000 AppEvents."""
     import shutil
 
     sounds_dir = nt5_dir / "Sounds"
@@ -2136,14 +2136,32 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
         ("Windows Logon Sound.wav",  "W2KLOGON.WAV", "W2K_LOGON_WAV"),
         ("Windows Logoff Sound.wav", "W2KLOGOF.WAV", "W2K_LOGOFF_WAV"),
         ("The Microsoft Sound.wav",  "MSSOUND.WAV",  "W2K_MSSOUND_WAV"),
+        ("chimes.wav",               "CHIMES.WAV",   None),
+        ("chord.wav",                "CHORD.WAV",    None),
+        ("ding.wav",                 "DING.WAV",     None),
         ("ir_begin.wav",             "IR_BEGIN.WAV", None),
         ("ir_end.wav",               "IR_END.WAV",   None),
         ("ir_inter.wav",             "IR_INTER.WAV", None),
+        ("recycle.wav",              "RECYCLE.WAV",  None),
+        ("ringin.wav",               "RINGIN.WAV",   None),
+        ("ringout.wav",              "RINGOUT.WAV",  None),
+        ("start.wav",                "START.WAV",    None),
     ]
+
+    xp_wav_names = {
+        "xpballn.wav", "xpbatcrt.wav", "xpbatlow.wav", "xpblkpop.wav",
+        "xpcrtstp.wav", "xpdef.wav", "xpding.wav", "xperror.wav",
+        "xpexcl.wav", "xphdfail.wav", "xphdinst.wav", "xphdrem.wav",
+        "xpinfbar.wav", "xplogoff.wav", "xplogon.wav", "xpmenu.wav",
+        "xpmin.wav", "xpnotify.wav", "xpprint.wav", "xprecycl.wav",
+        "xprestor.wav", "xpringin.wav", "xprngout.wav", "xpshutdn.wav",
+        "xpstart.wav", "xpstartu.wav",
+    }
+    xp_str_tokens = {name[:-4] for name in xp_wav_names}
 
     txt_wav_targets: dict[str, str] = {"start.wav": "1,,,,,,,26,0,0"}
     added_str: list[str] = []
-    existing_idx = {p.name.lower(): p for p in amd64.iterdir() if p.is_file()}
+    existing_idx = {fp.name.lower(): fp for fp in amd64.iterdir() if fp.is_file()}
     copied = 0
     for src_name, iso_name, str_tok in staged_wavs:
         src_p = sounds_dir / src_name
@@ -2151,8 +2169,10 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
             continue
         lo = iso_name.lower()
         comp_lo = lo[:-1] + "_"
-        if comp_lo in existing_idx:
+        if comp_lo in existing_idx and existing_idx[comp_lo].exists():
             existing_idx[comp_lo].unlink()
+        if lo in existing_idx and existing_idx[lo].exists():
+            existing_idx[lo].unlink()
         shutil.copy2(src_p, amd64 / iso_name)
         copied += 1
         if str_tok:
@@ -2161,17 +2181,29 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
         else:
             txt_wav_targets[lo] = "1,,,,,,,26,0,0"
 
-    def _read_inf(p: Path) -> tuple[str, str]:
-        raw = p.read_bytes()
+    # Remove Windows XP default WAV/WA_ files from staged AMD64 (and I386 if present)
+    removed_files = 0
+    xp_stage_names = xp_wav_names | {n[:-1] + "_" for n in xp_wav_names}
+    for sub in ("AMD64", "I386"):
+        sub_dir = build_dir / sub
+        if not sub_dir.is_dir():
+            continue
+        for fp in list(sub_dir.iterdir()):
+            if fp.is_file() and fp.name.lower() in xp_stage_names:
+                fp.unlink()
+                removed_files += 1
+
+    def _read_inf(fp: Path) -> tuple[str, str]:
+        raw = fp.read_bytes()
         if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
             return raw.decode("utf-16", errors="ignore"), "utf-16"
         return raw.decode("latin-1", errors="ignore"), "latin-1"
 
-    def _write_inf(p: Path, text: str, enc: str) -> None:
+    def _write_inf(fp: Path, text: str, enc: str) -> None:
         if enc == "utf-16":
-            p.write_bytes(b"\xff\xfe" + text.encode("utf-16-le"))
+            fp.write_bytes(b"\xff\xfe" + text.encode("utf-16-le"))
         else:
-            p.write_bytes(text.encode("latin-1", errors="replace"))
+            fp.write_bytes(text.encode("latin-1", errors="replace"))
 
     def _append_sec(lines: list[str], sec_name: str, new_lines: list[str]) -> list[str]:
         if not new_lines:
@@ -2199,7 +2231,17 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
             out.extend(to_add)
         return out
 
-    # 1. TXTSETUP.SIF: replace/uncomment existing WAV lines (including ir_*.wav 3,3) + add new ones
+    pat_xp_sdf = re.compile(
+        r"^[ \t]*(" + "|".join(re.escape(k) for k in sorted(xp_wav_names)) + r")[ \t]*=",
+        re.I,
+    )
+    pat_xp_str = re.compile(
+        r'^[ \t]*(' + "|".join(re.escape(k) for k in sorted(xp_str_tokens)) + r')[ \t]*=[ \t]*"Windows XP [^"]*\.wav"',
+        re.I,
+    )
+    removed_inf_refs = 0
+
+    # 1. TXTSETUP.SIF: replace/uncomment NT5 WAV lines + comment out XP WAV lines & strings
     txt_p = amd64 / "TXTSETUP.SIF"
     if txt_p.is_file():
         t_text, t_enc = _read_inf(txt_p)
@@ -2211,14 +2253,18 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
         )
         t_lines: list[str] = []
         seen_t: set[str] = set()
-        in_sdf = False
+        cur_sec = ""
         for ln in t_text.splitlines():
             st = ln.strip()
             if st.startswith("[") and st.endswith("]"):
-                in_sdf = (st.lower() == "[sourcedisksfiles]")
+                cur_sec = st[1:-1].strip().lower()
                 t_lines.append(ln)
                 continue
-            if in_sdf:
+            if cur_sec in ("sourcedisksfiles", "sourcedisksfiles.amd64"):
+                if not st.startswith(";") and pat_xp_sdf.match(ln):
+                    t_lines.append(f";NT5 {ln}")
+                    removed_inf_refs += 1
+                    continue
                 m = pat_wav.match(ln)
                 if m:
                     k = m.group(1).lower()
@@ -2226,21 +2272,42 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
                         t_lines.append(f"{k} = {txt_wav_targets[k]}")
                         seen_t.add(k)
                     continue
+            elif cur_sec == "strings":
+                if not st.startswith(";") and pat_xp_str.match(ln):
+                    t_lines.append(f";NT5 {ln}")
+                    removed_inf_refs += 1
+                    continue
             t_lines.append(ln)
         missing_sdf = [f"{k} = {v}" for k, v in sorted(txt_wav_targets.items()) if k not in seen_t]
         t_lines = _append_sec(t_lines, "SourceDisksFiles", missing_sdf)
         t_lines = _append_sec(t_lines, "Strings", added_str)
         _write_inf(txt_p, "\r\n".join(t_lines) + "\r\n", t_enc)
 
-    # 1b. LAYOUT.INF: uncomment start.wav if FDV commented it
+    # 1b. LAYOUT.INF: uncomment start.wav if FDV commented it, and comment out XP WAV lines & strings
     lay_p = amd64 / "LAYOUT.INF"
     if lay_p.is_file():
         l_text, l_enc = _read_inf(lay_p)
         pat_lstart = re.compile(r"^[ \t]*;+[ \t]*(?:FDV[A-Z_]*[ \t]+)?(start\.wav[ \t]*=.*)$", re.I)
-        l_lines = [pat_lstart.sub(r"\1", ln) for ln in l_text.splitlines()]
+        l_lines: list[str] = []
+        cur_sec = ""
+        for ln in l_text.splitlines():
+            st = ln.strip()
+            if st.startswith("[") and st.endswith("]"):
+                cur_sec = st[1:-1].strip().lower()
+                l_lines.append(ln)
+                continue
+            if cur_sec in ("sourcedisksfiles", "sourcedisksfiles.amd64") and not st.startswith(";") and pat_xp_sdf.match(ln):
+                l_lines.append(f";NT5 {ln}")
+                removed_inf_refs += 1
+                continue
+            if cur_sec == "strings" and not st.startswith(";") and pat_xp_str.match(ln):
+                l_lines.append(f";NT5 {ln}")
+                removed_inf_refs += 1
+                continue
+            l_lines.append(pat_lstart.sub(r"\1", ln))
         _write_inf(lay_p, "\r\n".join(l_lines) + "\r\n", l_enc)
 
-    # 2. DOSNET.INF: uncomment or ensure d1,<wav> without duplicates
+    # 2. DOSNET.INF: comment out d*,XP*.wav and uncomment/ensure d1,<nt5 wav> without duplicates
     dos_p = amd64 / "DOSNET.INF"
     if dos_p.is_file():
         d_text, d_enc = _read_inf(dos_p)
@@ -2256,8 +2323,14 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
             st = ln.strip()
             if not st.startswith(";"):
                 m_act = re.match(r"^d\d+,[ \t]*([^,\s;]+)", st, re.I)
-                if m_act and m_act.group(1).lower() in txt_wav_targets:
-                    seen_d.add(m_act.group(1).lower())
+                if m_act:
+                    fname = m_act.group(1).lower()
+                    if fname in xp_wav_names:
+                        d_lines.append(f";NT5 {ln}")
+                        removed_inf_refs += 1
+                        continue
+                    if fname in txt_wav_targets:
+                        seen_d.add(fname)
                 d_lines.append(ln)
                 continue
             m = pat_dn_cmt.match(ln)
@@ -2272,7 +2345,7 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
         d_lines = _append_sec(d_lines, "Files", missing_dos)
         _write_inf(dos_p, "\r\n".join(d_lines) + "\r\n", d_enc)
 
-    # 3. HIVEDEF.INF: map Windows 2000 default sound scheme (matching eXPerience2KConfig.c)
+    # 3. HIVEDEF.INF: map Windows 2000 default sound scheme and clear any remaining XP WAV refs
     sound_map = {
         (".default", ".default"):             "ding.wav",
         (".default", "criticalbatteryalarm"): "ding.wav",
@@ -2297,30 +2370,66 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
         r'^(HKCU,"AppEvents\\Schemes\\Apps\\([^\\"]+)\\([^\\"]+)\\\.(Current|Default)","",0x[0-9a-fA-F]+,)".*"$',
         re.I,
     )
+    pat_xp_ev = re.compile(
+        r'^([ \t]*HKCU,"AppEvents\\[^"]+",[^,]*,[^,]*,)"[^"]*(?:%WINDOWS_XP_[A-Z0-9_]+%|Windows XP [^"]*\.wav)[^"]*"[ \t]*$',
+        re.I,
+    )
+    pat_xp_hdef_str = re.compile(
+        r'^[ \t]*WINDOWS_XP_[A-Z0-9_]+[ \t]*=[ \t]*"Windows XP [^"]*\.wav"',
+        re.I,
+    )
     updated_keys = 0
     for sub in ("AMD64", "I386"):
         hd = build_dir / sub / "HIVEDEF.INF"
         if not hd.is_file():
             continue
         h_text, h_enc = _read_inf(hd)
-        out_h = []
+        out_h: list[str] = []
         changed = False
         for ln in h_text.splitlines():
-            m = pat_ev.match(ln.strip())
-            if m:
-                k = (m.group(2).lower(), m.group(3).lower())
-                if k in sound_map:
-                    wav = sound_map[k]
-                    val = f"%SystemRoot%\\media\\{wav}" if wav else ""
-                    out_h.append(f'{m.group(1)}"{val}"')
+            st = ln.strip()
+            if not st.startswith(";"):
+                m = pat_ev.match(st)
+                if m:
+                    k = (m.group(2).lower(), m.group(3).lower())
+                    if k in sound_map:
+                        wav = sound_map[k]
+                        val = f"%SystemRoot%\\media\\{wav}" if wav else ""
+                        out_h.append(f'{m.group(1)}"{val}"')
+                        updated_keys += 1
+                        changed = True
+                        continue
+                m_xp = pat_xp_ev.match(ln)
+                if m_xp:
+                    out_h.append(f'{m_xp.group(1)}""')
                     updated_keys += 1
                     changed = True
                     continue
             out_h.append(ln)
+
+        # Comment out unused WINDOWS_XP_* string definitions if no active line still references them
+        still_used = any(
+            not ln.lstrip().startswith(";") and re.search(r"%WINDOWS_XP_[A-Z0-9_]+%", ln, re.I)
+            for ln in out_h
+        )
+        if not still_used:
+            final_h: list[str] = []
+            for ln in out_h:
+                if not ln.lstrip().startswith(";") and pat_xp_hdef_str.match(ln):
+                    final_h.append(f";NT5 {ln}")
+                    removed_inf_refs += 1
+                    changed = True
+                else:
+                    final_h.append(ln)
+            out_h = final_h
+
         if changed:
             _write_inf(hd, "\r\n".join(out_h) + "\r\n", h_enc)
 
-    print(f"  [sounds] staged {copied} NT5 WAVs (+start.wav) and updated {updated_keys} AppEvents registry entries")
+    print(
+        f"  [sounds] staged {copied} NT5 WAVs, purged {removed_files} XP WAV files "
+        f"({removed_inf_refs} INF refs), updated {updated_keys} AppEvents entries"
+    )
     return updated_keys
 
 
