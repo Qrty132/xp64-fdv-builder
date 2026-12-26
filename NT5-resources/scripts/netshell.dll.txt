@@ -57,3 +57,6 @@ SaveAs=	NewFiles\netshell.dll
 -addoverwrite "eXPerience2K\netshell\1918.ico", ICONGROUP, 1918,
 -addoverwrite "eXPerience2K\netshell\1919.ico", ICONGROUP, 1919,
 -addoverwrite "eXPerience2K\netshell\1920.ico", ICONGROUP, 1920,
+-addoverwrite eXPerience2K\netshell\1011.ico,  ICONGROUP, 1011, 
+-addoverwrite eXPerience2K\netshell\1012.ico,  ICONGROUP, 1012, 
+-addoverwrite eXPerience2K\netshell\1013.ico,  ICONGROUP, 1013, 

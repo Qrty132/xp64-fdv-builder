@@ -42,4 +42,7 @@ SaveAs=   NewFiles\xpsp2res.dll
 -addoverwrite eXPerience2K\xpsp2res\10703.ico,  ICONGROUP, 10703, 
 -addoverwrite eXPerience2K\xpsp2res\10704.ico,  ICONGROUP, 10704, 
 -addoverwrite eXPerience2K\xpsp2res\10800.ico,  ICONGROUP, 10800, 
+-addoverwrite eXPerience2K\xpsp2res\800.ico,  ICONGROUP, 800, 
+-addoverwrite eXPerience2K\xpsp2res\1014.ico,  ICONGROUP, 1014, 
+-addoverwrite eXPerience2K\xpsp2res\1023.ico,  ICONGROUP, 1023, 
 
