@@ -76,6 +76,7 @@ Each drop-in folder includes its own `README.md` with download links, extraction
 - Fix start menu banner branding
 - Integration of ntvdm / otvdm for 16-bit application support
 - Windows XP x86 Support (NT5.1)
+- Restarting in "MS-DOS Mode" (basically automatic dualboot)
 
 ## Credits & Acknowledgments
 
