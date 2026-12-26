@@ -261,7 +261,8 @@
       "18,,sniffpol.dll,1",
       "18,,sstub.dll,1",
       "18,,tshoot.dll,1",
-      "25,%SRCHASST%,srchui.dll,2"
+      "25,%SRCHASST%,srchui.dll,2",
+      "16425,,shimgvw.dll,1"
     ],
     "oobe_activate": [
       "Name=%oobe_desc%,0x0000002",

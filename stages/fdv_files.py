@@ -24,7 +24,7 @@ def build_removal_set() -> set:
     for name in ("TXTSETUP.json", "LAYOUT.json"):
         data = json.load(open(os.path.join(DIFFS, name), encoding="utf-8"))
         bases.update(n.lower() for n in data.get("removed_filenames", []))
-    bases.update({"wpabaln.exe", "hnetwiz.dll", "netsetup.cpl", "netsetup.exe", "netsetup.dll"})
+    bases.update({"wpabaln.exe", "hnetwiz.dll", "netsetup.cpl", "netsetup.exe", "netsetup.dll", "shimgvw.dll"})
     expanded = set()
     for n in bases:
         expanded.add(n)

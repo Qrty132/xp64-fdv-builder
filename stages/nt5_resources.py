@@ -2433,6 +2433,157 @@ def patch_nt5_sound_scheme(build_dir: Path, nt5_dir: Path) -> int:
     return updated_keys
 
 
+
+def patch_nt5_screensaver(build_dir: Path, nt5_dir: Path) -> int:
+    """Remove logon.scr and replace it with NT5-resources/assets/Flying Windows.scr."""
+    import shutil
+    scr_src = nt5_dir / "assets" / "Flying Windows.scr"
+    if not scr_src.is_file():
+        raise FileNotFoundError(f"Missing NT5 screensaver asset: {scr_src}")
+
+    amd64 = build_dir / "AMD64"
+    iso_name = "SSFLYWIN.SCR"
+    dst_name = "Flying Windows.scr"
+    scr_size = scr_src.stat().st_size
+
+    removed_bins = 0
+    for sub in ("AMD64", "I386"):
+        sdir = build_dir / sub
+        if not sdir.is_dir():
+            continue
+        for fp in list(sdir.iterdir()):
+            if fp.is_file() and fp.name.lower() in {
+                "logon.sc_", "logon.scr", "wlogon.sc_", "wlogon.scr",
+                "ssflywin.sc_", "ssflywin.scr",
+            }:
+                fp.unlink()
+                removed_bins += 1
+
+    shutil.copy2(scr_src, amd64 / iso_name)
+
+    def _read_inf(fp: Path) -> tuple[str, str]:
+        raw = fp.read_bytes()
+        if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
+            return raw.decode("utf-16"), "utf-16"
+        return raw.decode("cp1252", errors="replace"), "cp1252"
+
+    def _write_inf(fp: Path, text: str, enc: str) -> None:
+        norm = text.replace("\r\n", "\n").replace("\r", "\n").replace("\n", "\r\n")
+        fp.write_bytes(norm.encode(enc))
+
+    def _append_sec(lines: list[str], sec_name: str, new_line: str) -> list[str]:
+        target = sec_name.lower()
+        start, end = None, None
+        for idx, ln in enumerate(lines):
+            m = re.match(r"^\s*\[([^\]]+)\]", ln)
+            if m:
+                if start is not None:
+                    end = idx
+                    break
+                if m.group(1).strip().lower() == target:
+                    start = idx
+        if start is None:
+            return lines + ["", f"[{sec_name}]", new_line]
+        if end is None:
+            end = len(lines)
+        pos = end
+        while pos > start + 1 and not lines[pos - 1].strip():
+            pos -= 1
+        return lines[:pos] + [new_line] + lines[pos:]
+
+    hits = removed_bins + 1
+
+    txt_entry = f'ssflywin.scr = 1,,,,,,,2,0,0,"{dst_name}"'
+    lay_entry = f'ssflywin.scr = 100,,{scr_size},,,,,2,0,0,"{dst_name}"'
+    dos_entry = "d1,ssflywin.scr"
+
+    # 1. TXTSETUP.SIF & LAYOUT.INF
+    for inf_name, new_entry in (("TXTSETUP.SIF", txt_entry), ("LAYOUT.INF", lay_entry)):
+        fp = amd64 / inf_name
+        if not fp.is_file():
+            continue
+        text, enc = _read_inf(fp)
+        lines = text.splitlines()
+        out: list[str] = []
+        cur_sec = ""
+        inserted = False
+        has_ssflywin = any(
+            re.match(r"^\s*ssflywin\.scr\s*=", ln, re.I)
+            for ln in lines
+            if not ln.lstrip().startswith(";")
+        )
+        for ln in lines:
+            m = re.match(r"^\s*\[([^\]]+)\]", ln)
+            if m:
+                cur_sec = m.group(1).strip().lower()
+                out.append(ln)
+                continue
+            if not ln.lstrip().startswith(";") and re.match(r"^\s*w?logon\.scr\s*=", ln, re.I):
+                out.append(";NT5 " + ln)
+                hits += 1
+                if cur_sec in ("sourcedisksfiles", "sourcedisksfiles.amd64") and not inserted and not has_ssflywin:
+                    out.append(new_entry)
+                    inserted = True
+                    hits += 1
+            else:
+                out.append(ln)
+        if not inserted and not has_ssflywin:
+            out = _append_sec(out, "SourceDisksFiles", new_entry)
+            hits += 1
+        _write_inf(fp, "\n".join(out) + "\n", enc)
+
+    # 2. DOSNET.INF
+    dos_p = amd64 / "DOSNET.INF"
+    if dos_p.is_file():
+        text, enc = _read_inf(dos_p)
+        lines = text.splitlines()
+        out = []
+        cur_sec = ""
+        inserted = False
+        has_ssflywin = any(
+            re.match(r"^\s*d\d+\s*,\s*ssflywin\.scr\s*$", ln, re.I)
+            for ln in lines
+            if not ln.lstrip().startswith(";")
+        )
+        for ln in lines:
+            m = re.match(r"^\s*\[([^\]]+)\]", ln)
+            if m:
+                cur_sec = m.group(1).strip().lower()
+                out.append(ln)
+                continue
+            if not ln.lstrip().startswith(";") and re.match(r"^\s*d\d+\s*,\s*w?logon\.scr\s*$", ln, re.I):
+                out.append(";NT5 " + ln)
+                hits += 1
+                if cur_sec == "files" and not inserted and not has_ssflywin:
+                    out.append(dos_entry)
+                    inserted = True
+                    hits += 1
+            else:
+                out.append(ln)
+        if not inserted and not has_ssflywin:
+            out = _append_sec(out, "Files", dos_entry)
+            hits += 1
+        _write_inf(dos_p, "\n".join(out) + "\n", enc)
+
+    # 3. HIVEDEF.INF: replace any remaining active logon.scr path (preserves FDV's "(none)")
+    hdef_p = amd64 / "HIVEDEF.INF"
+    if hdef_p.is_file():
+        text, enc = _read_inf(hdef_p)
+        new_lines = []
+        changed = False
+        for ln in text.splitlines():
+            if not ln.lstrip().startswith(";") and re.search(r"logon\.scr", ln, re.I):
+                ln = re.sub(r"logon\.scr", dst_name, ln, flags=re.I)
+                changed = True
+                hits += 1
+            new_lines.append(ln)
+        if changed:
+            _write_inf(hdef_p, "\n".join(new_lines) + "\n", enc)
+
+    print(f"  [screensaver] removed logon.scr ({removed_bins} binary), staged {iso_name} -> {dst_name} ({scr_size:,} B)")
+    return hits
+
+
 def apply_nt5_resources(build_dir: Path, nt5_dir: Path) -> None:
     """Main entry point called by build.py immediately before mkisofs."""
     payload_dir = nt5_dir
@@ -2512,12 +2663,13 @@ def apply_nt5_resources(build_dir: Path, nt5_dir: Path) -> None:
     ux_hits = patch_shell_ux_defaults(build_dir)
     theme_hits = patch_default_ms_sans_serif_theme(build_dir)
     sound_hits = patch_nt5_sound_scheme(build_dir, nt5_dir)
+    scr_hits = patch_nt5_screensaver(build_dir, nt5_dir)
     for n in sorted(notes):
         print(n)
     print(
         f"[nt5_resources] Complete: patched {patched_files} PE binaries ({total_ops} resource updates), "
         f"WIN32K watermark={w32k_hits}, INF branding={hive_hits}, TXTSETUP.SIF={txt_hits}, "
-        f"shell UX={ux_hits} (REGINST={reginst_hits}), MS Sans Serif theme updates={theme_hits}, NT5 sounds={sound_hits}."
+        f"shell UX={ux_hits} (REGINST={reginst_hits}), MS Sans Serif theme updates={theme_hits}, NT5 sounds={sound_hits}, NT5 screensaver={scr_hits}."
     )
 
 

@@ -1507,6 +1507,14 @@ def _build_post_sp2_5eraph(args) -> int:
                         if comp_f.exists():
                             comp_f.unlink()
 
+    # Purge FDV-removed shimgvw binaries from staged ISO
+    for _sub in ("AMD64", "I386"):
+        _sdir = build_dir / _sub
+        if _sdir.is_dir():
+            for _p in list(_sdir.iterdir()):
+                if _p.is_file() and _p.name.lower() in {"shimgvw.dl_", "shimgvw.dll", "wshimgvw.dl_", "wshimgvw.dll"}:
+                    _p.unlink()
+
     # 3. Re-inject 5eraph INF entries clobbered by FDV Stage 1 & 2
     print("Re-injecting 5eraph TXTSETUP.SIF, DOSNET.INF, and SYSOC.INF entries ...")
     _reinject_5eraph_infs(amd64, manifest, i5_mod)
@@ -1721,6 +1729,14 @@ if __name__ == "__main__":
     # Stage 1 & 2: FDV file pruning + INF component stripping into FDVFILES_X64/
     run_stage("stages/fdv_files.py")
     run_stage("stages/fdv_infs.py")
+
+    # Purge FDV-removed shimgvw binaries from staged ISO
+    for _sub in ("AMD64", "I386"):
+        _sdir = Path(BUILD_DIR) / _sub
+        if _sdir.is_dir():
+            for _p in list(_sdir.iterdir()):
+                if _p.is_file() and _p.name.lower() in {"shimgvw.dl_", "shimgvw.dll", "wshimgvw.dl_", "wshimgvw.dll"}:
+                    _p.unlink()
 
     # Overlay generated FDVFILES_X64/{AMD64,I386} onto iso_build/ and remove competing vanilla .IN_/.SI_
     for sub in ("AMD64", "I386"):
