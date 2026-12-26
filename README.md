@@ -68,6 +68,15 @@ Each drop-in folder includes its own `README.md` with download links, extraction
 | `--clean-only` | Clean workspace without building (keeps `--out` ISO or newest `xp_x64_*.iso`). |
 | `--clean-dry-run` | Preview what `--clean` or `--clean-only` would remove without deleting files. |
 
+## Still To do
+
+- Make FDV integration optional
+- All Microsoft redist packages included (.net, C++, etc.)
+- Automatic downloading of required files
+- Fix start menu banner branding
+- Integration of ntvdm / otvdm for 16-bit application support
+- Windows XP x86 Support (NT5.1)
+
 ## Credits & Acknowledgments
 
 - **Fred Vorck** — For **FDVfiles** and foundational Windows reduction work: [vorck.com/windows/xpsp4.html (Wayback Machine)](https://web.archive.org/web/20110429052312/http://www.vorck.com/windows/xpsp4.html)
