@@ -1675,6 +1675,24 @@ def _build_post_sp2_5eraph(args) -> int:
             no_update=args.xpmn_no_update,
         )
 
+    if getattr(args, "ntvdmx64", None):
+        ntv_spec = importlib.util.spec_from_file_location("ntvdmx64", root / "stages" / "ntvdmx64.py")
+        ntv_mod = importlib.util.module_from_spec(ntv_spec)
+        ntv_spec.loader.exec_module(ntv_mod)
+        ntv_dir = Path(args.ntvdmx64)
+        if not ntv_dir.is_absolute():
+            ntv_dir = root / ntv_dir
+        ntv_mod.apply_ntvdmx64(build_dir, ntv_dir)
+
+    if getattr(args, "otvdm", None):
+        otv_spec = importlib.util.spec_from_file_location("otvdm", root / "stages" / "otvdm.py")
+        otv_mod = importlib.util.module_from_spec(otv_spec)
+        otv_spec.loader.exec_module(otv_mod)
+        otv_dir = Path(args.otvdm)
+        if not otv_dir.is_absolute():
+            otv_dir = root / otv_dir
+        otv_mod.apply_otvdm(build_dir, otv_dir)
+
     subprocess.run(
         [
             "mkisofs", "-b", "boot.img", "-no-emul-boot",
@@ -1707,6 +1725,8 @@ if __name__ == "__main__":
     ap.add_argument("--xp-modern-network", nargs="?", const="XPModernNetwork", default=None, help="Auto-clone/compile r57zone/XPModernNetwork (TLS 1.3 schannel.dll x64+x86 + CreateLocalCertificate.exe) before mkisofs")
     ap.add_argument("--wolfssl-ref", default="v5.9.4-stable", help="With --xp-modern-network: wolfSSL git tag/branch/commit (default: v5.9.4-stable)")
     ap.add_argument("--xpmn-no-update", action="store_true", help="With --xp-modern-network: reuse existing cached clones without git fetch/pull")
+    ap.add_argument("--ntvdmx64", nargs="?", const="NTVDMx64", default=None, help="Integrate clean XP x64 NTVDMx64 (HAXM + enhanced vdmredir + WOW32/OLE2XP/VFW16) before mkisofs")
+    ap.add_argument("--otvdm", nargs="?", const="otvdm", default=None, help="Stage standalone WineVDM (otvdm) backup into C:\\WINNT\\otvdm with right-click menu and 0OTVDM toggle scripts")
     ap.add_argument("--out", default="xp_x64_post_sp2_fdv_test.iso", help="Output ISO path for --post-sp2")
     ap.add_argument("--clean", action="store_true", help="Remove staging dirs, caches, backups, and older xp_x64_*.iso files after build")
     ap.add_argument("--clean-only", action="store_true", help="Clean workspace without building (keeps --out ISO or newest xp_x64_*.iso)")

@@ -40,3 +40,25 @@ GUIRUNONCE/*
 # XPModernNetwork payloads (keep README.md)
 XPModernNetwork/*
 !XPModernNetwork/README.md
+
+# Local NTVDMx64 / HAXM binaries (keep README.md)
+NTVDMx64/*
+!NTVDMx64/README.md
+
+# NTVDMx64 / WineVDM local payloads & test artifacts
+NTVDMx64/
+ntvdmx64*.zip
+IntelHaxm_xp64.sys
+otvdm/
+otvdm*.zip
+debug_iso/
+debug_tools.iso
+*.qcow2
+*.sock
+iso_build*/
+
+# Local WineVDM (otvdm) backup binaries (keep README.md)
+otvdm/*
+!otvdm/README.md
+
+# Debug ISO & QEMU test artifacts
